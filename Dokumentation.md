@@ -1,9 +1,8 @@
-## Termin: **DATUM**
-* Inhalt
+## Termin: 04.10.2022
+* Kick-off
+* Organisatorisches
 
 ***
 
-## Termin: **DATUM**
-* Inhalt
-
-...
+## Termin: 10.10.2022
+* ...
