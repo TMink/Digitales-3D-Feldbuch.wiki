@@ -30,7 +30,7 @@ Anschließend wurden anhand der HMWs Langzeitziele von den Teammitgliedern in Ei
 ## 14.00 bis 14.10: Auswertung der Langzeitziele
 Nachdem von den einzelnen Teammitgliedern jeweils ein Langzeitziel definiert wurde, wurden diese gegenübergestellt. Jedes Teammitglied stimmte anschließend mit 2 Stimmen für das ihm oder ihr wichtigste Ziel ab, wodurch sich als Team auf das wichtigste Ziel geeinigt werden konnte. Das ausgewählte Ziel soll als Fokus für die weitere Arbeit in der Sprintwoche dienen: 
 _Nach einem Zeitraum von 1,5 Jahren soll ein zusammengefügtes Cluster aus mehreren Einzelthemen für die Nutzung auf mobilen Endgeräten optimiert sein, dass auch ohne die zwingende Notwendigkeit einer dauerhaften Internetverbindung von verschiedenen Endgeräten aus genutzt werden kann._
--	Bilder einfügen - 
+
 ![Definierte Langzeitziele](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/alleLangzeitziele.jpg?raw=true)
 ![Voting der Langzeitziele](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/LangzeitzieleVoting.jpg?raw=true)
 
