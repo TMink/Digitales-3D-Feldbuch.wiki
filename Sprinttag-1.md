@@ -47,7 +47,7 @@ Um die möglichen Probleme bei der Verwirklichung des Projekts zu verdeutlichen,
 
 ## 14.40 – 14.50: Bewertung der „Can we…?“-Fragen
 Anschließend wurden die verschiedenen Fragen vom Team gesichtet und bewertet. Dazu wurden die notiertet Fragen gemeinsam durchgesprochen und von den einzelnen Teammitgliedern nach Wichtigkeit gewertet. Daraus ergaben sich drei zentrale Fragen, wovon eine als übergeordnete Hauptfrage im weiteren Sprint behandelt werden soll: 
-*** Können wir die geforderte Rechenleistung für ein beliebiges mobiles Endgerät optimieren? **
+* **Können wir die geforderte Rechenleistung für ein beliebiges mobiles Endgerät optimieren?**
 * Können wir die offline Nutzung aller Teilfunktionen des Systems ermöglichen?
 * Was, wenn die Rechenleistung nicht ausgelagert werden kann? 
 
