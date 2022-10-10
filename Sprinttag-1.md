@@ -9,6 +9,7 @@ Gestartet wurde mit einem Experteninterview, im Zuge dessen „How might we…?�
 ## 13.20 – 13.30: Ordnen und Kategorisieren der HMWs
 Pro Teammitglied wurden jeweils mehrere HMWs auf Post Its notiert und anschließend gegenübergestellt. Dabei wurden doppelte Karten zusammengeführt oder ggf. entfernt. Nach anschließender Festlegung der finalen HMWs wurden diese in unterschiedliche Kategorien eingeteilt.
 - Bilder einfügen – 
+![HMWs](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/HMWs.jpg?raw=true)
 
 ## 13.30 – 13.40
 Pause
