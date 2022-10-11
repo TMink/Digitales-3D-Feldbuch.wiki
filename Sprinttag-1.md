@@ -52,9 +52,9 @@ _Nach einem Zeitraum von 1,5 Jahren soll ein zusammengefügtes Cluster aus mehre
 Pause
 
 ### 14.20 – 14.30: Iteration der bisherigen Ergebnisse
-Bevor mit dem nächsten Schritt des Sprints fortgefahren wurde, wurden die bisherigen Ergebnisse vom gesamten Team erneut gesichtet. Dabei wurde deutlich, dass eine leichte Umsortierung der HMWs in unterschiedliche Kategorien als sinnvoller für die weitere Arbeit erschien. Die Sortierung wurde entsprechend angepasst. 
+Bevor mit dem nächsten Schritt des Sprints fortgefahren wurde, wurden die bisherigen Ergebnisse vom gesamten Team erneut gesichtet. Dabei wurde deutlich, dass eine leichte Umsortierung der HMWs in unterschiedliche Kategorien als sinnvoller für die weitere Arbeit erschien. Die Sortierung wurde entsprechend angepasst. Zudem wurden die Kategorien entsprechend benannt. 
 
-Bild einfügen
+![Iteration](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Kategorien_benannt.jpg?raw=true)
 
 
 ***
