@@ -79,5 +79,6 @@ Anschließend wurden die verschiedenen Fragen vom Team gesichtet und bewertet. D
 ### Ab 14.50 – 15.30: Erstellung der Map
 Mit den gesammelten Ergebnissen des ersten Sprinttags und den daraus resultierenden Hauptfragestellungen, Problemen und dem Langzeitziel wurde eine Map erstellt, welche die Nutzung des erzielten Systems darstellt. 
 
-Bild einfügen 
+![Map](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Map.png?raw=true)
+
 
