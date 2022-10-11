@@ -8,8 +8,7 @@ In Vorarbeit wurde von den einzelnen Teammitgliedern in Einzelarbeit eine Recher
 ### 11.00 – 11.10: Diskussion der Rechercheergebnisse
 Die notierten Rechercheergebnisse wurden anschließend gegenübergestellt, vorgestellt und im Team diskutiert. 
 
-![Crazy8](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Crazy8.jpg?raw=true)
-
+![lightning Demo](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/LightningDemo.jpg?raw=true)
 
 ## 4-Step Sketch
 ### 11.10 – 11.30: Beginn des 4 Step Sketch
@@ -24,7 +23,7 @@ Nach der Erstellung wurden die einzelnen Sketche wurden diese gegenübergestellt
 Im Anschluss an den ersten Sketch wurde die Crazy8 Methode angewandt, um die bisherigen Ideen zu vertiefen. Dabei fertigte jedes Teammitglied 8 Sketches an, die das System darstellen sollen. 
 Der eigentlich folgende Solution Sketch wurde für die Arbeit ausgelassen, da dieser erfordert hätte, dass jedes Teammitglied eigenhändig eine neue Skizze erstellt, welche am nächsten Tag besprochen wird. Die Gruppe erarbeitete sich die besten Lösungen jedoch am selben Tag in Teamarbeit.
 
-Bild 
+![Crazy8](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Crazy8.jpg?raw=true)
 
 ### 12.00 – 13.00: Pause 
 
