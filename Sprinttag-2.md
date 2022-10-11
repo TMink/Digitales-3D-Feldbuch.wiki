@@ -36,3 +36,8 @@ Im Zuge der Speed Critique wurden die einzelnen Sketch Ergebnisse durch die einz
 * Alles soll inhaltlich und visuell veränderbar sein
 * Karte mit verschiedenen Orten innerhalb einer Ausgrabung soll dargestellt werden können
 * Harris Matrix soll dargestellt werden können 
+
+## Straw Poll Vote
+### 13.50 – 14.10: Straw Poll Vote
+Im Zuge des Straw Poll Votes wurden die zuvor als besten empfundenen Sketche erneut von den Teammitgliedern in Einzelarbeit bewertet. Dabei wählte jedes Mitglied ein Sketch Element für die weitere Arbeit aus und begründete die jeweilige Entscheidung. Die Votes wurden in Form von Markierungen festgehalten. 
+
