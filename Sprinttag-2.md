@@ -3,7 +3,7 @@ _Tagesziele: Erstellung von Lightning Demos, Anfertigung mehrerer Sketche, Speed
 
 ## Lightning Demos
 ### 10.45 – 11:00: Lightning Demos 
-In Vorarbeit wurde von den einzelnen Teammitgliedern in Einzelarbeit eine Recherche durchgeführt, um bestehende Softwarelösungen, Ideen und Paper zum Themengebiet zu finden. Die jeweiligen Ideen wurden auf Post It Notes notiert.
+In Vorarbeit wurde von den einzelnen Teammitgliedern in Einzelarbeit eine Recherche durchgeführt, um bestehende Softwarelösungen, Ideen und wissenschaftliche Publikationen zum Themengebiet zu finden. Die jeweiligen Ideen wurden auf Post-It-Notes notiert.
 
 ### 11.00 – 11.10: Diskussion der Rechercheergebnisse
 Die notierten Rechercheergebnisse wurden anschließend gegenübergestellt, vorgestellt und im Team diskutiert. 
@@ -15,7 +15,7 @@ Die notierten Rechercheergebnisse wurden anschließend gegenübergestellt, vorge
 Auf Basis der Rechercheergebnisse und der bereits erarbeiteten Ergebnisse des ersten Sprinttags wurden in Einzelarbeit ersten Sketches für das mögliche System erstellt. 
 
 ### 11.30 – 11.40: Besprechung der Sketche
-Nach der Erstellung wurden die einzelnen Sketche wurden diese gegenübergestellt und von den Team Mitgliedern diskutiert.
+Nach der Erstellung der einzelnen Sketche wurden diese gegenübergestellt und von den Team Mitgliedern diskutiert.
 
 ![ersterSketch](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/ersteSketches.jpg?raw=true)
 
@@ -36,7 +36,7 @@ Im Zuge der Speed Critique wurden die einzelnen Sketch Ergebnisse durch die einz
 * Karte mit verschiedenen Orten innerhalb einer Ausgrabung soll dargestellt werden können
 * Harris Matrix soll dargestellt werden können 
 
-Als Ergebnis der Speed critique wurden die folgenden Sketch Elemente als am wichtigsten empfunden: 
+Als Ergebnis der Speed Critique wurden die folgenden Sketch Elemente als am wichtigsten empfunden: 
 
 ![Ergebnisse Speed Critique](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/ErgebnisSpeedCritique.png?raw=true)
 
@@ -67,7 +67,7 @@ ___
 
 * Wenn man draufklickt, vergrößert sich ein Element
 * Übersichtlichkeit: wenn Nutzer ein Element auswählt, wird ein Elementen vergrößert
-* Quasi Weiterentwicklung des 1. Gewählten Sketch 
+* Quasi Weiterentwicklung des 1. gewählten Sketch 
 
 ___
 ### Decider Votes
@@ -75,6 +75,6 @@ ___
 <img src="https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Strawpoll3.JPG?raw=true" width=50%>
 <img src="https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Strawpoll4.JPG?raw=true" width=50%>
 
-* Wichtig, dass man einen Fokus auf etwas hat und man ggf. ein Element großziehen kann 
+* Wichtig, dass man einen Fokus auf etwas hat und man ggf. ein Element vergößern kann 
 * Mitte Standard Ansicht und oben rechts detailliertere Ansicht, wenn Einzelelement ausgewählt wird 
 * Alle Felder die gerade Sketches sind könnten alle zu einem System gehören und einzelne Teilaspekte/Features darstellen, die in der Hauptansicht nicht geöffnet 
