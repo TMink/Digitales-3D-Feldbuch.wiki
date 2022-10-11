@@ -45,3 +45,31 @@ Als Ergebnis der Speed critique wurden die folgenden Sketch Elemente als am wich
 Im Zuge des Straw Poll Votes wurden die zuvor als besten empfundenen Sketche erneut von den Teammitgliedern in Einzelarbeit bewertet. Dabei wählte jedes Mitglied ein Sketch Element für die weitere Arbeit aus und begründete die jeweilige Entscheidung. Die Votes wurden in Form von Markierungen festgehalten. 
 
 ![Straw Poll Vote](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/strawPollVote.png?raw=true)
+
+![1.Bild](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Strawpoll1.JPG?raw=true)
+
+* Aufgeräumt
+* Fokus auf den relevanten Aspekten
+* für Prototyp gut geeignet
+* keine Ablenkung durch Toolbars etc.
+* am meisten Möglichkeiten viele Artefakte im Prototyp zu liefern 
+
+![2.Bild](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Strawpoll2.JPG?raw=true)
+
+* beinhaltet alle beweglichen Kacheln
+* alle notwendigen Infos
+* ausführliche Darstellung
+
+![3.Bild](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Strawpoll3.JPG?raw=true)
+
+* Wenn man draufklickt, vergrößert sich ein Element
+* Übersichtlichkeit: wenn Nutzer ein Element auswählt, wird ein Elementen vergrößert
+* Quasi Weiterentwicklung des 1. Gewählten Sketch 
+
+### Decider Votes
+![3.Bild](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Strawpoll3.JPG?raw=true)
+![4.Bild](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Strawpoll4.JPG?raw=true)
+
+* Wichtig, dass man einen Fokus auf etwas hat und man ggf. ein Element großziehen kann 
+* Mitte Standard Ansicht und oben rechts detailliertere Ansicht, wenn Einzelelement ausgewählt wird 
+* Alle Felder die gerade Sketches sind könnten alle zu einem System gehören und einzelne Teilaspekte/Features darstellen, die in der Hauptansicht nicht geöffnet 
