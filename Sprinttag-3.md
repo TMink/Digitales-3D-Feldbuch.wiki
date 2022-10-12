@@ -1,7 +1,5 @@
 _Tagesziel: User Test Flow, Storyboard entwickeln_ 
 
-***
-
 
 ## User Test Flow
 ### 11.40 – 11.55: User Test Flow
