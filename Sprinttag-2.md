@@ -10,6 +10,8 @@ Die notierten Rechercheergebnisse wurden anschließend gegenübergestellt, vorge
 
 ![lightning Demo](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/LightningDemo.jpg?raw=true)
 
+***
+
 ## 4-Step Sketch
 ### 11.10 – 11.30: Beginn des 4 Step Sketch
 Auf Basis der Rechercheergebnisse und der bereits erarbeiteten Ergebnisse des ersten Sprinttags wurden in Einzelarbeit ersten Sketches für das mögliche System erstellt. 
@@ -26,6 +28,8 @@ Der eigentlich folgende Solution Sketch wurde für die Arbeit ausgelassen, da di
 ![Crazy8](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Crazy8.jpg?raw=true)
 
 ### 12.00 – 13.00: Pause 
+
+***
 
 ## Speed Critique
 ### 13.00 – 13-30: Speed Critique
