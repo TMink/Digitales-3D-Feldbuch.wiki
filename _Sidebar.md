@@ -1,15 +1,15 @@
-* [Startseite](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki)
+[Startseite](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki)
 
-* [Dokumentation](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Dokumentation)
+[Dokumentation](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Dokumentation)
 
-* [Designsprint](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Designsprint-Dokumentation)
+[Designsprint](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Designsprint-Dokumentation)
 
-  * [Sprinttag 1](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Sprinttag-1)
+> [Sprinttag 1](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Sprinttag-1)
 
-  * [Sprinttag 2](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Sprinttag-2)
- 
-  * [Sprinttag 3](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Sprinttag-3)
+> [Sprinttag 2](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Sprinttag-2)
 
-  * [Sprinttag 4](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Sprinttag-4)
+> [Sprinttag 3](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Sprinttag-3)
 
-  * [Offene Fragen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Offene-Fragen)
+> [Sprinttag 4](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Sprinttag-4)
+
+> [Offene Fragen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Offene-Fragen)
