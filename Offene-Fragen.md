@@ -3,4 +3,5 @@ Im Laufe der Sprintwoche haben sich im Team mehrere Fragen im Bezug auf die konk
 * Soll Login gegeben sein?
 * Soll man sich über die App miteinander vernetzen können? 
 * Soll das System nur als digitaler Notizblock für eine Einzelperson dienen? 
-* Sollen Nutzer zusammen an Projekten arbeiten können bzw. als Gruppe über das System agieren können? 
+* Sollen Nutzer zusammen an Projekten arbeiten können bzw. als Gruppe über das System agieren können?
+* Soll das Syystem dedizierte Bestätigungsbuttons beinhalten?
