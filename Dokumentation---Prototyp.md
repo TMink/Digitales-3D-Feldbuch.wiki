@@ -6,3 +6,7 @@ In Vorarbeit wurden die bestehenden Ergebnisse aus den vorherigen Projekten gesi
 
 Bild einfügen 
 
+
+## Offene Fragen
+Im Laufe des Tages haben sich verschiedene Fragen ergeben, welche als Ausgangspunkt für die Nutzerinterviews genutzt werden können und mit dem Product Owner besprochen werden sollen: 
+* Sollen wir uns auf Tablet Layout beschränken oder auch eine Handy Darstellung bereitstellen?
