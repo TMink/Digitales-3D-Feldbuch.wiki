@@ -17,3 +17,4 @@ Bilder einfügen
 ## Offene Fragen
 Im Laufe des Tages haben sich verschiedene Fragen ergeben, welche als Ausgangspunkt für die Nutzerinterviews genutzt werden können und mit dem Product Owner besprochen werden sollen: 
 * Sollen wir uns auf Tablet Layout beschränken oder auch eine Handy Darstellung bereitstellen?
+* Wie soll mit inkonsistenten Angaben umgegangen werden? Auf welchen Daten soll der Fokus liegen? 
