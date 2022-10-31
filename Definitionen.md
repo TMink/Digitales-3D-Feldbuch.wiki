@@ -69,28 +69,28 @@ Der generische Befund enthält nur unspezifische Angaben und Assoziationen zu an
      * **Grabtyp** Typ des Grabes
      * **Grabkonstruktion** Beschreibung eventueller Konstruktionen innerhalb des Grabes
   * **Baulicher Bestand** Der bauliche Bestand bezeichnet vergrabene Gebäude. Hauptsächlich werden hiermit Mauer- oder Fundamentreste dokumentiert.
-     * **Bauart**
-     * **Mauerwerk**
-     * **Struktur**
-     * **Stilmerkmale**
-     * **Material**
-     * **Steingröße**
-     * **Steinmaterial**
-     * **Steinbearbeitung**
-     * **Spolien**
-     * **Ziegelart**
-     * **Ziegelgröße**
-     * **Herstellungsmerkmale Ziegel**
-     * **Bindung**
-     * **Zusammensetzung**
-     * **Korngröße**
-     * **Bindungskonsistenz**
-     * **Fugenbild**
-     * **Fugendimensionen**
-     * **Oberflächengestaltung**
-     * **Stärke**
-     * **Ausdehnung**
-     * **Zusammensetzung**
-     * **Verputzkonsistenz**
-     * **Zuschlagstoffe**
-     * **Mehrlagigkeit**
+     * **Bauart** Beschreibt Art der Mauer
+     * **Mauerwerk** Arten von verwendeten Materialen
+     * **Struktur** Bauart
+     * **Stilmerkmale** Architektonische und Stylistische Merkmale Merkmale und Elemente von erkennbaren Stilen und Architekturtypen
+     * **Material** Art der verwendeten Materialien (Arten von Steinen und Ziegeln)
+     * **Steingröße** Größe der Steine
+     * **Steinmaterial** Material an Steinen
+     * **Steinbearbeitung** Ob und wie die Steine bearbeitet wurden
+     * **Spolien** Zweitnutzung von Steinen
+     * **Ziegelart** Art der Ziegel
+     * **Ziegelgröße** Größe der Ziegel
+     * **Herstellungsmerkmale Ziegel** Zeichen oder Merkmale auf Ziegeln
+     * **Bindung** Art der Bindung
+     * **Zusammensetzung** Zusammensetzung der Bindung
+     * **Korngröße** Größe von Bindungskörnern (in cm)
+     * **Bindungskonsistenz** Konsistenz der Bindung
+     * **Fugenbild** Merkmale der Fugen
+     * **Fugendimensionen** Dimensionen der Fugen
+     * **Oberflächengestaltung** Oberfläche des Verputzes
+     * **Stärke** Dicke des Verputzeses
+     * **Ausdehnung** Ausdehnung und Verlauf des Verputzes
+     * **Zusammensetzung** Zusammensetzung des Verputzes
+     * **Verputzkonsistenz** Konsistenz des Verputzes
+     * **Zuschlagstoffe** Zuschlagstoffe im Verputz
+     * **Mehrlagigkeit** Lagen des Verputzes
