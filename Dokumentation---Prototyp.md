@@ -1,7 +1,7 @@
 ## Start – 10.00: Tagesplanung
 Am 31.10. wurde ein Prototyp angefertigt, welcher die Funktionalitäten und Entitäten des zu erstellenden Systems umfassen sollte. Dazu wurden in der Gruppe die Aufgaben für den Tag besprochen und verschiedene Rollen vergeben. Wie bereits bei m Design Sprint erzeugten Prototyp wurde dieser ebenso in Figma erstellt. Die eigentliche Arbeit am Design des Prototyps übernahmen hierbei Julian und Oliver. Tobias sammelte die jeweiligen Informationen aus den gegebenen Materialien zusammen und prüfte die jeweiligen Anforderungen, die zu erfüllen galten. Die Dokumentation des Tages wurde von Aileen vorgenommen. 
 
-## 10.15: Start des neuen Prototyps
+## 10.15: Start des neuen Prototyps mit der Übernahme bestehender Screens
 In Vorarbeit wurden die bestehenden Ergebnisse aus den vorherigen Projekten gesichtet. Der Fokus lag für die Gestaltung des Prototyps hierbei auf der Verwendung der Ergebnisse der Masterarbeit von Lukas Büscher mit dem Titel „Konzeption, Implementierung und Evaluation eines Softwaresystems zur Dokumentation von archäologischen Grabungen“ aus dem Jahr 2020. Zu übernehmen galten die einzelnen Funktionen und Entitäten mit ihren jeweiligen Eigenschaften, sowie bestehende Designs und Farbschemas. Für die Arbeit am Prototyp wurden verschiedene Designvorlagen aus der Masterarbeit kopiert und als Vorlage verwendet. Im Zuge dessen wurde zudem geplant, welche Screens verwirklicht werden sollten. Als Ausgangspunkt galt zunächst der Screen, welcher die Übersicht der Funde darstellt. Um die Arbeit an den weiteren Screens zu erleichtern, wurden einzelne Designelemente gruppiert. 
 
 Bilder einfügen 
