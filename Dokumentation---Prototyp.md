@@ -11,7 +11,25 @@ Um das Design der Screens in der Masterarbeit an die gewählte Darstellung am iP
 ## 11.10: Erstellung von Schnitt-, Befund-. Proben- und Info-Übersichten
 In Anpassung an den bereits bestehenden Screen mit der Fundübersicht und der Erstellung eines neuen Fundes wurden Übersicht Screens für Befunde, Schnitte, Informationen und Proben erstellt. Zudem wurden im gleichen Design wie für den Fund Screens für die Erstellung neuer Befunde, Schnitte, Infos und Proben erstellt. Für die einzelnen Screens wurden dabei die jeweiligen Daten aus den entsprechenden Datenmodellen übernommen. 
 
-Bilder einfügen
+Bilder zu Übersichten einfügen 
+
+### Befund
+Zum Erstellen eines Befunds kann in der entsprechenden Übersicht eine Befundnummer, eine Beschreibung, die Kurzansprache, Lokalisierung, Interpretation, Befundtyp, Zugehörige Schnitte und zugehörige Funde angegeben werden. Neben diesen allgemeinen Daten können entsprechend typspezifische Daten, Einschlüsse und verbundene  Befunde ausgewählt werden 
+
+Bild zu „neuen Befund erstellen“ einfügen
+
+### Schnitt
+Zum Erstellen eines Schnitts kann der Schnittname, eine Beschreibung, das Startniveau und das Endniveau angegeben werden. 
+
+Bild zu „neuen Schnitt erstellen“ einfügen
+
+### Proben
+Zum Erstellen einer Probe können Probennummer, Typ und Beschreibung angegeben werden. 
+Bild zu „neue Probe erstellen“ einfügen
+
+### Info
+Bild einfügen
+
 
 
 ## Offene Fragen
