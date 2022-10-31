@@ -8,6 +8,12 @@ Bilder einfügen
 
 Um das Design der Screens in der Masterarbeit an die gewählte Darstellung am iPad12 Pro anzupassen, wurde eine scrollbare Darstellung gewählt, durch die alle notwendigen Informationen auf einem Screen sichtbar bleiben. Parallel zur Abriet am Prototypen wurden [wichtige Informationen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Informationen) zur Gestaltung und zur Erleichterung der weiteren Arbeit entsprechend schriftlich festgehalten. Fehlende Informationen, welche im bisherigen Design nicht vorhanden waren, wurden entsprechen Abgleich des jeweiligen Datenmodells ergänzt.
 
+## 11.10: Erstellung von Schnitt-, Befund-. Proben- und Info-Übersichten
+In Anpassung an den bereits bestehenden Screen mit der Fundübersicht und der Erstellung eines neuen Fundes wurden Übersicht Screens für Befunde, Schnitte, Informationen und Proben erstellt. Zudem wurden im gleichen Design wie für den Fund Screens für die Erstellung neuer Befunde, Schnitte, Infos und Proben erstellt. Für die einzelnen Screens wurden dabei die jeweiligen Daten aus den entsprechenden Datenmodellen übernommen. 
+
+Bilder einfügen
+
+
 ## Offene Fragen
 Im Laufe des Tages haben sich verschiedene Fragen ergeben, welche als Ausgangspunkt für die Nutzerinterviews genutzt werden können und mit dem Product Owner besprochen werden sollen: 
 * Sollen wir uns auf Tablet Layout beschränken oder auch eine Handy Darstellung bereitstellen?
