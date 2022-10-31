@@ -38,3 +38,4 @@ Im Laufe des Tages haben sich verschiedene Fragen ergeben, welche als Ausgangspu
 * Wie soll mit inkonsistenten Angaben umgegangen werden? Auf welchen Daten soll der Fokus liegen? 
 * Welche Daten sollen im Reiter „Proben“ angegeben werden? (3D-Modelle?)
 * Welche Optionen sollen angezeigt werden wenn auf den Menü Button (4 Striche) geklickt wird?
+* Zu welcher Überkategorie werden die Proben zugeordnet? 
