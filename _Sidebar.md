@@ -1,6 +1,6 @@
 [Startseite](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki)
 
-[Informationen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Dokumentation)
+[Informationen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Informationen)
 
 [Dokumentation](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Dokumentation)
 
