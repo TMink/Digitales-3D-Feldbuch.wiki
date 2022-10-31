@@ -44,6 +44,10 @@ Die Info-Übersicht bietet eine Übersicht über die Grabung. Dabei werden Bezei
 Bild zu „Info Übersicht“ einfügen
 
 
+## Einbindung eines 3D-Modells
+Ziel war es des Weiteren, die Möglichkeit zum Anzeigen eines 3D-Modells in das System einzubinden. Da dazu bisher keine Umsetzung vorgegeben war, wurde ein Button zum Anzeigen eines entsprechenden Modells in einer Schnittseite erzeugt. Nach Auswahl eines Schnitts kann dann über den Button das dazu passende 3D-Modell aufgerufen werden. Diese beispielhafte Möglichkeit soll mit dem Product Owner und den Ansprechpartnern im archäologischen Institut besprochen werden. 
+
+Bilder einfügen
 
 
 ## Offene Fragen
