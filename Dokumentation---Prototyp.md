@@ -67,3 +67,4 @@ Im Laufe des Tages haben sich verschiedene Fragen ergeben, welche als Ausgangspu
 * Wie soll die Interaktion über die einzelnen Entitäten funktionieren bzw. in welchem Kontext sollen 3D-Modelle angezeigt werden?
 * Was genau ist ein Schnitt? (Unklare Definitionen in den einzelnen Dokumenten)
 * An welcher Stelle ist eine 3D-Ansicht am sinnvollsten? (Teil des Schnitts?)
+* Wird ein Befund mit einer Shapefile eingezeichnet? 
