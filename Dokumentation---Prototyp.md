@@ -49,6 +49,13 @@ Ziel war es des Weiteren, die Möglichkeit zum Anzeigen eines 3D-Modells in das 
 
 Bilder einfügen
 
+## Weitere Überlegungen
+* Extrabereich zum Anzeigen eines separaten „3D-Bereich“
+* Liste zum Aufrufen bestehender 3D-Modelle 
+* leerer 3D-Raum mit aufgelisteten Modellen an der Seite die in den Bereich gezogen werden können 
+* im 3D-Bereich verschiedene Filter welche Schnitte, Funde, etc. angezeigt werden sollen 
+* über Menü im 3D-Bereich Auswahlmöglichkeit, woran gearbeitet werden soll 
+
 
 ## Offene Fragen
 Im Laufe des Tages haben sich verschiedene Fragen ergeben, welche als Ausgangspunkt für die Nutzerinterviews genutzt werden können und mit dem Product Owner besprochen werden sollen: 
