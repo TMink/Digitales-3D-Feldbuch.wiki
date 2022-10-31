@@ -1,7 +1,7 @@
-## Start – 10.00: Tagesplanung
+## Tagesplanung
 Am 31.10. wurde ein Prototyp angefertigt, welcher die Funktionalitäten und Entitäten des zu erstellenden Systems umfassen sollte. Dazu wurden in der Gruppe die Aufgaben für den Tag besprochen und verschiedene Rollen vergeben. Wie bereits bei m Design Sprint erzeugten Prototyp wurde dieser ebenso in Figma erstellt. Die eigentliche Arbeit am Design des Prototyps übernahmen hierbei Julian und Oliver. Tobias sammelte die jeweiligen Informationen aus den gegebenen Materialien zusammen und prüfte die jeweiligen Anforderungen, die zu erfüllen galten. Die Dokumentation des Tages wurde von Aileen vorgenommen. 
 
-## 10.15: Start des neuen Prototyps mit der Übernahme bestehender Screens
+## Start des neuen Prototyps mit der Übernahme bestehender Screens
 In Vorarbeit wurden die bestehenden Ergebnisse aus den vorherigen Projekten gesichtet. Der Fokus lag für die Gestaltung des Prototyps hierbei auf der Verwendung der Ergebnisse der Masterarbeit von Lukas Büscher mit dem Titel „Konzeption, Implementierung und Evaluation eines Softwaresystems zur Dokumentation von archäologischen Grabungen“ aus dem Jahr 2020. Zu übernehmen galten die einzelnen Funktionen und Entitäten mit ihren jeweiligen Eigenschaften, sowie bestehende Designs und Farbschemas. Für die Arbeit am Prototyp wurden verschiedene Designvorlagen aus der Masterarbeit kopiert und als Vorlage verwendet. Im Zuge dessen wurde zudem geplant, welche Screens verwirklicht werden sollten. Als Ausgangspunkt galt zunächst der Screen, welcher die Übersicht der Funde darstellt. Um die Arbeit an den weiteren Screens zu erleichtern, wurden einzelne Designelemente gruppiert. 
 
 Bilder einfügen 
@@ -13,7 +13,7 @@ Bild aus Masterarbeit einfügen
 
 Um das Design der Screens in der Masterarbeit an die gewählte Darstellung am iPad12 Pro anzupassen, wurde eine scrollbare Darstellung gewählt, durch die alle notwendigen Informationen auf einem Screen sichtbar bleiben. Parallel zur Abriet am Prototypen wurden [wichtige Informationen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Informationen) zur Gestaltung und zur Erleichterung der weiteren Arbeit entsprechend schriftlich festgehalten. Fehlende Informationen, welche im bisherigen Design nicht vorhanden waren, wurden entsprechen Abgleich des jeweiligen Datenmodells ergänzt.
 
-## 11.10: Erstellung von Schnitt-, Befund-. Proben- und Info-Übersichten
+## Erstellung von Schnitt-, Befund-. Proben- und Info-Übersichten
 In Anpassung an den bereits bestehenden Screen mit der Fundübersicht und der Erstellung eines neuen Fundes wurden Übersicht Screens für Befunde, Schnitte, Informationen und Proben erstellt. Zudem wurden im gleichen Design wie für den Fund Screens für die Erstellung neuer Befunde, Schnitte, Infos und Proben erstellt. Für die einzelnen Screens wurden dabei die jeweiligen Daten aus den entsprechenden Datenmodellen übernommen. Die einzelnen Übersichten sind zudem ausklappbar gestaltet, sodass die jeweiligen Infos zu Schnitten, Funden und Befunden dargestellt werden können. 
 
 
