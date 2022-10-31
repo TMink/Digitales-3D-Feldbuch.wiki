@@ -94,3 +94,58 @@ Der generische Befund enthält nur unspezifische Angaben und Assoziationen zu an
      * **Verputzkonsistenz** Konsistenz des Verputzes
      * **Zuschlagstoffe** Zuschlagstoffe im Verputz
      * **Mehrlagigkeit** Lagen des Verputzes
+
+## UTM Messpunkt
+Der UTM Messpunkt existiert hauptsächlich um die im digitalen Feldbuch gespeicherten Daten mit den, von Tachymetern eingesessenen Daten, zu Verknüpfen.
+* **Tachymeter ID** Die im Tachymeter verwendete ID um die Daten zu verknüpfen
+* **Kommentar** Beschreibung des Messpunktes (Fundort, Eckpunkt etc.)
+* **Ostwert**
+* **Nordwert**
+* **Höhenwert**
+
+## Abmessung
+Eine Abmessung beschreibt Längen, Breiten oder Höhen von Befunden. Auch Abmessungen wie Durchmesser von Funden können beschrieben werden.
+* **Bezeichnung** Beschreibt die gemessene Dimension (Durchmesser, Höhe, Breite etc.)
+* **Genauigkeit** Kommentar zur Messgenauigkeit, oder ob eventuell ein Schätzwert oder Ähnliches vorliegt.
+* **Von** Minimum des Messwertes
+* **Bis** Maximum des Messwertes
+* **Einheit** Einheit in der gemessen wurde (mm, cm, m etc.)
+
+## Farbe
+Die Munsell Farbkodierung wird verwendet, um unabhängig von Lichtverhältnissen die Farbe von Objekten zu dokumentieren. Sie besteht aus den drei Werten Hue Value und Chroma. Um die Farben ungefähr auf Bildschirmen darzustellen können entsprechende RGB Werte erzeugt werden.
+* **Bezeichnung** Textuelle Bezeichnung der Farbe
+* **Hue** Lightness
+* **Value** Saturation
+* **Chroma** Farbwert
+* **Hex-Farbwert** Hex-Kodierung des Farbwerts
+
+## Einschluss
+Als Einschlüsse werden Vorkommen von Materialen in Befunden bezeichnet.
+* **Bezeichnung** Material oder Art des Einschluss
+* **Prozentsatz** Geschätzte Mengenangabe des Einschlusses relativ zum Befund
+
+## Datierung
+Zeitliche Einordnung von Objekten
+* **Genauigkeit** Kurzer Kommentar, ob es Ungenauigkeiten bei der Datierung gibt
+* **Grobdatierung von** Älteste Epoche der Grobdatierung
+* **Grobdatierung bis** Jüngste Epoche der Grobdatierung
+* **Feindatierung von** Ältestes Jahr der Feindatierung
+* **Feindatierung von Ära** Ära des ältesten Jahres (v. Chr. / n. Chr.)
+* **Feindatierung bis** Jüngstes Jahr der Feindatierung
+* **Feindatierung bis Ära** Ära des jüngsten Jahres (v. Chr. / n. Chr.)
+
+## Bild
+Zugefügte Bilder
+* **Nummer** Eindeutiger Indikator
+* **Bezeichnung** Textuelle Beschreibung
+* **Datei** Kodierte Bilddatei
+
+## Zusatzattribut
+Element, um die Erweiterbarkeit zu implementieren
+* **Name** Name des Attributs
+* **Wert** Wert des Attributs
+
+## Probe
+* **Probennummer** ID der Probe
+* **Typ** Art der Probe
+* **Beschreibung** Textuelle Beschreibung der Probe
