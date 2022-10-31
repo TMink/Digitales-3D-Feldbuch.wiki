@@ -2,6 +2,8 @@
 
 [Informationen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Informationen)
 
+> [Datenmodelle](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Datenmodelle)
+
 [Designsprint](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Designsprint-Dokumentation)
 
 > [Sprinttag 1](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Sprinttag-1)
