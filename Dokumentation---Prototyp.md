@@ -5,30 +5,44 @@ Am 31.10. wurde ein Prototyp angefertigt, welcher die Funktionalitäten und Enti
 In Vorarbeit wurden die bestehenden Ergebnisse aus den vorherigen Projekten gesichtet. Der Fokus lag für die Gestaltung des Prototyps hierbei auf der Verwendung der Ergebnisse der Masterarbeit von Lukas Büscher mit dem Titel „Konzeption, Implementierung und Evaluation eines Softwaresystems zur Dokumentation von archäologischen Grabungen“ aus dem Jahr 2020. Zu übernehmen galten die einzelnen Funktionen und Entitäten mit ihren jeweiligen Eigenschaften, sowie bestehende Designs und Farbschemas. Für die Arbeit am Prototyp wurden verschiedene Designvorlagen aus der Masterarbeit kopiert und als Vorlage verwendet. Im Zuge dessen wurde zudem geplant, welche Screens verwirklicht werden sollten. Als Ausgangspunkt galt zunächst der Screen, welcher die Übersicht der Funde darstellt. Um die Arbeit an den weiteren Screens zu erleichtern, wurden einzelne Designelemente gruppiert. 
 
 Bilder einfügen 
+Bild zu Fundübersicht einfügen
+
+Bild zu "neuen Fund erstellen" einfügen
+
+Bild aus Masterarbeit einfügen 
 
 Um das Design der Screens in der Masterarbeit an die gewählte Darstellung am iPad12 Pro anzupassen, wurde eine scrollbare Darstellung gewählt, durch die alle notwendigen Informationen auf einem Screen sichtbar bleiben. Parallel zur Abriet am Prototypen wurden [wichtige Informationen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Informationen) zur Gestaltung und zur Erleichterung der weiteren Arbeit entsprechend schriftlich festgehalten. Fehlende Informationen, welche im bisherigen Design nicht vorhanden waren, wurden entsprechen Abgleich des jeweiligen Datenmodells ergänzt.
 
 ## 11.10: Erstellung von Schnitt-, Befund-. Proben- und Info-Übersichten
 In Anpassung an den bereits bestehenden Screen mit der Fundübersicht und der Erstellung eines neuen Fundes wurden Übersicht Screens für Befunde, Schnitte, Informationen und Proben erstellt. Zudem wurden im gleichen Design wie für den Fund Screens für die Erstellung neuer Befunde, Schnitte, Infos und Proben erstellt. Für die einzelnen Screens wurden dabei die jeweiligen Daten aus den entsprechenden Datenmodellen übernommen. 
 
-Bilder zu Übersichten einfügen 
 
 ### Befund
 Zum Erstellen eines Befunds kann in der entsprechenden Übersicht eine Befundnummer, eine Beschreibung, die Kurzansprache, Lokalisierung, Interpretation, Befundtyp, Zugehörige Schnitte und zugehörige Funde angegeben werden. Neben diesen allgemeinen Daten können entsprechend typspezifische Daten, Einschlüsse und verbundene  Befunde ausgewählt werden 
+
+Bild zu Befundübersicht einfügen
 
 Bild zu „neuen Befund erstellen“ einfügen
 
 ### Schnitt
 Zum Erstellen eines Schnitts kann der Schnittname, eine Beschreibung, das Startniveau und das Endniveau angegeben werden. 
 
+Bild zu Schnittübersicht einfügen
+
 Bild zu „neuen Schnitt erstellen“ einfügen
 
 ### Proben
 Zum Erstellen einer Probe können Probennummer, Typ und Beschreibung angegeben werden. 
+
+Bild zu Probenübersicht einfügen
+
 Bild zu „neue Probe erstellen“ einfügen
 
 ### Info
-Bild einfügen
+Die Info-Übersicht bietet eine Übersicht über die Grabung. Dabei werden Bezeichnung, Beschreibung, die beauftragte Organisation und Auftraggeber, sowie Ort und Grabungsfokus dargestellt.
+
+Bild zu „Info Übersicht“ einfügen
+
 
 
 
