@@ -6,6 +6,8 @@
 
 > [Begrifflichkeiten](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Begrifflichkeiten)
 
+> [Definitionen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Definitionen)
+
 [Designsprint](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Designsprint-Dokumentation)
 
 > [Sprinttag 1](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Sprinttag-1)
