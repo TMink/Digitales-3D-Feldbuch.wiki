@@ -1,1 +1,1 @@
-## Datenmodelle
+**[Datenmodelle](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Datenmodelle)**
