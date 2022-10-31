@@ -53,3 +53,4 @@ Im Laufe des Tages haben sich verschiedene Fragen ergeben, welche als Ausgangspu
 * Welche Daten sollen im Reiter „Proben“ angegeben werden? (3D-Modelle?)
 * Welche Optionen sollen angezeigt werden wenn auf den Menü Button (4 Striche) geklickt wird?
 * Zu welcher Überkategorie werden die Proben zugeordnet? 
+* Wie soll die Interaktion über die einzelnen Entitäten funktionieren bzw. in welchem Kontext sollen 3D-Modelle angezeigt werden?
