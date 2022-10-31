@@ -1,5 +1,7 @@
 [Startseite](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki)
 
+[Informationen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Dokumentation)
+
 [Dokumentation](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Dokumentation)
 
 [Designsprint](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Designsprint-Dokumentation)
