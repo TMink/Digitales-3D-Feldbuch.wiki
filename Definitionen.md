@@ -78,19 +78,19 @@ Der generische Befund enthält nur unspezifische Angaben und Assoziationen zu an
      * **Steinmaterial**
      * **Steinbearbeitung**
      * **Spolien**
-     * ****
-     * ****
-     * ****
-     * ****
-     * ****
-     * ****
-     * ****
-     * ****
-     * ****
-     * ****
-     * ****
-     * ****
-     * ****
-     * ****
-     * ****
-     * ****
+     * **Ziegelart**
+     * **Ziegelgröße**
+     * **Herstellungsmerkmale Ziegel**
+     * **Bindung**
+     * **Zusammensetzung**
+     * **Korngröße**
+     * **Bindungskonsistenz**
+     * **Fugenbild**
+     * **Fugendimensionen**
+     * **Oberflächengestaltung**
+     * **Stärke**
+     * **Ausdehnung**
+     * **Zusammensetzung**
+     * **Verputzkonsistenz**
+     * **Zuschlagstoffe**
+     * **Mehrlagigkeit**
