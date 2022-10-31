@@ -1,0 +1,2 @@
+Informationen zum Aufbau der Vorgängerprojekte
+**[Datenmodelle](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Sprinttag-1)**
