@@ -4,12 +4,11 @@ Am 31.10. wurde ein Prototyp angefertigt, welcher die Funktionalitäten und Enti
 ## Start des neuen Prototyps mit der Übernahme bestehender Screens
 In Vorarbeit wurden die bestehenden Ergebnisse aus den vorherigen Projekten gesichtet. Der Fokus lag für die Gestaltung des Prototyps hierbei auf der Verwendung der Ergebnisse der Masterarbeit von Lukas Büscher mit dem Titel „Konzeption, Implementierung und Evaluation eines Softwaresystems zur Dokumentation von archäologischen Grabungen“ aus dem Jahr 2020. Zu übernehmen galten die einzelnen Funktionen und Entitäten mit ihren jeweiligen Eigenschaften, sowie bestehende Designs und Farbschemas. Für die Arbeit am Prototyp wurden verschiedene Designvorlagen aus der Masterarbeit kopiert und als Vorlage verwendet. Im Zuge dessen wurde zudem geplant, welche Screens verwirklicht werden sollten. Als Ausgangspunkt galt zunächst der Screen, welcher die Übersicht der Funde darstellt. Um die Arbeit an den weiteren Screens zu erleichtern, wurden einzelne Designelemente gruppiert. 
 
-Bilder einfügen 
-Bild zu Fundübersicht einfügen
 
-Bild zu "neuen Fund erstellen" einfügen
+![Fundübersicht](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Prototyp2/%C3%9Cbersicht%20der%20Funde.png?raw=true)
 
-Bild aus Masterarbeit einfügen 
+![Neuen Fund erstellen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Prototyp2/Neuen%20Fund%20erstellen.png?raw=true)
+
 
 Um das Design der Screens in der Masterarbeit an die gewählte Darstellung am iPad12 Pro anzupassen, wurde eine scrollbare Darstellung gewählt, durch die alle notwendigen Informationen auf einem Screen sichtbar bleiben. Parallel zur Abriet am Prototypen wurden [wichtige Informationen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Informationen) zur Gestaltung und zur Erleichterung der weiteren Arbeit entsprechend schriftlich festgehalten. Fehlende Informationen, welche im bisherigen Design nicht vorhanden waren, wurden entsprechen Abgleich des jeweiligen Datenmodells ergänzt.
 
@@ -20,34 +19,44 @@ In Anpassung an den bereits bestehenden Screen mit der Fundübersicht und der Er
 ### Befund
 Zum Erstellen eines Befunds kann in der entsprechenden Übersicht eine Befundnummer, eine Beschreibung, die Kurzansprache, Lokalisierung, Interpretation, Befundtyp, Zugehörige Schnitte und zugehörige Funde angegeben werden. Neben diesen allgemeinen Daten können entsprechend typspezifische Daten, Einschlüsse und verbundene  Befunde ausgewählt werden 
 
-Bild zu Befundübersicht einfügen
+![Befundübersicht](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Prototyp2/%C3%9Cbersicht%20der%20Befunde.png?raw=true)
 
-Bild zu „neuen Befund erstellen“ einfügen
+![Neuen Befund erstellen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Prototyp2/Neuen%20Befund%20erstellen.png?raw=true)
+
+![Befund Details](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Prototyp2/Befund%20Details%20(Baulicher%20Bestand).png?raw=true)
 
 ### Schnitt
 Zum Erstellen eines Schnitts kann der Schnittname, eine Beschreibung, das Startniveau und das Endniveau angegeben werden. 
 
-Bild zu Schnittübersicht einfügen
+![Schnittübersicht](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Prototyp2/Schnitte.png?raw=true)
 
-Bild zu „neuen Schnitt erstellen“ einfügen
+![Neuen Schnitt erstellen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Prototyp2/Neuen%20Schnitt%20erstellen.png?raw=true)
+
+![Schnittdetails](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Prototyp2/Schnittdetails.png?raw=true)
+
 
 ### Proben
 Zum Erstellen einer Probe können Probennummer, Typ und Beschreibung angegeben werden. 
 
-Bild zu Probenübersicht einfügen
+![Probenübersicht](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Prototyp2/Proben.png?raw=true)
 
-Bild zu „neue Probe erstellen“ einfügen
+![Neue Probe erstellen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Prototyp2/Neue%20Probe%20erstellen.png?raw=true)
 
 ### Info
 Die Info-Übersicht bietet eine Übersicht über die Grabung. Dabei werden Bezeichnung, Beschreibung, die beauftragte Organisation und Auftraggeber, sowie Ort und Grabungsfokus dargestellt.
 
-Bild zu „Info Übersicht“ einfügen
-
+![Infos](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Prototyp2/Info.png?raw=true)
 
 ## Einbindung eines 3D-Modells
 Ziel war es des Weiteren, die Möglichkeit zum Anzeigen eines 3D-Modells in das System einzubinden. Da dazu bisher keine Umsetzung vorgegeben war, wurde ein Button zum Anzeigen eines entsprechenden Modells in einer Schnittseite erzeugt. Nach Auswahl eines Schnitts kann dann über den Button das dazu passende 3D-Modell aufgerufen werden. Diese beispielhafte Möglichkeit soll mit dem Product Owner und den Ansprechpartnern im archäologischen Institut besprochen werden. 
 
-Bilder einfügen
+![Menü](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Prototyp2/Schnitte-1.png?raw=true)
+
+![3D-Bereich 1](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Prototyp2/Schnittdetails%20-%203D-Ansicht-1.png?raw=true)
+
+![3D-Bereich 2](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/blob/main/DesignSprint/Fotos/Prototyp2/Schnittdetails%20-%203D-Ansicht-2.png?raw=true)
+
+
 
 ## Weitere Überlegungen
 * Extrabereich zum Anzeigen eines separaten „3D-Bereich“
