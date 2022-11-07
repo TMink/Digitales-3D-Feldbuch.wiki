@@ -1,4 +1,4 @@
-Im Rahmen des Projekts „Colonia4D“ wurden folgende Anforderungen für die zu erstellende Applikation aufgestellt.
+Im Rahmen des Projekts _Colonia4D_ wurden folgende Anforderungen für die zu erstellende Applikation aufgestellt.
 
 ## Basisanfoderungen
 * Das System muss die Möglichkeit bieten, ein neues 3D-Modell in die Anwendung einzufügen.
@@ -32,7 +32,7 @@ Im Rahmen des Projekts „Colonia4D“ wurden folgende Anforderungen für die zu
 * Das System sollte die Möglichkeit bieten, neue Funde in die Anwendungen einzupflegen.
 * Das System sollte die Möglichkeit bieten, eigene Zeitabschnitte anlegen zu können, in die die Funde eingeordnet werden können.
 
-## Weiter Anforderungen, welche im Projekte „Colonia MeshUp“ bearbeitet wurden
+## Weiter Anforderungen, welche im Projekte _Colonia MeshUp_ bearbeitet wurden
 * Das System muss die Möglichkeit bieten, den zeitlichen Verlauf der Ausgrabungsstätte in einem 3D-Modell (schichtweise) nachvollziehen zu können.
 * Das System muss die Möglichkeit bieten alle Funde in einem gewissen Bereich des 3D Modells visuell anzuzeigen.
 * Das System soll die Möglichkeit bieten, Erdschichten verschiedener Zeitepochen farblich zu unterscheiden und hervorzuheben.
