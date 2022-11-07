@@ -8,4 +8,6 @@ Informationen zum Aufbau der Vorgängerprojekte
 
 **[Funktionen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Funktionen)**
 
-**[Anforderungen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Anforderungen)**
+**[Anforderungen Colonia4D](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Anforderungen Colonia 4D)**
+
+**[Anforderungen Colonia MeshUp](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Anforderungen Colonia MeshUp)**
