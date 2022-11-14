@@ -1,7 +1,9 @@
 ### Datum : 10.10.2022
 ### Ort : Campus Gummersbach, Raum 3204
 ### Teilnehmer : Oliver Mertens, Tobias Mink, Julian Hardtun, Aileen Jurkosek, Fabian Friedrichs, Prof. Dr. Horst Stenzel
+
 ***
+
 * Vorstellung des Projekts durch die Betreuer und Vorstellung der Teilnehmer
 * Festlegung des Kommunikationsrahmen für die Veranstaltung (**Kommunikation per Mail**)
 * Einführung in das Thema des Projekts
@@ -19,7 +21,9 @@
 * Besprechung der einzelnen Bewertungskriterien für das Projekt (**siehe Ilias**)
 * Strukturierung des Projekts soll nach der Einarbeitung in Form von Exposé und Zeitplan erfolgen (bis circa Mitte November)
 * Connected Papers als Ratschlag, um zusammenhängende Paper zum Themengebiet zu finden
+
 ***
+
 ### Aufgabe/-n bis zum nächsten Meeting
 * Sichtung und Einarbeitung bisheriger Ergebnisse und Paper
 * Paper/Themen sollen in Form von Seminarvorträgen präsentiert werden
