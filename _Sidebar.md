@@ -14,7 +14,7 @@
 
 >> [10.10.2022: Kick-off](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Kick-off)
 
->> [24.10.2022: Vorträge über kontextbezogene Papers](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
+>> [24.10.2022: Vorträge über kontextbezogene Papers](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Vortr%C3%A4ge-%C3%BCber-kontextbezogene-Papers)
 
 >> [07.11.2022: Besprechung des Projektfortschritts und des erstellten Prototyps](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Besprechung-des-Projektfortschritts-und-des-erstellten-Prototyps)
 
