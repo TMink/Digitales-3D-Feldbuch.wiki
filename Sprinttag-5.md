@@ -14,7 +14,7 @@ Im ersten Schritt des Interviews wird der Interviewte dazu aufegfordert sich eig
 ### 2. Schritt: Aufgabe lösen
 Im zweiten Schritt wird der Interviewte gebeten einen konkreten Ablauf im Prototypen durchzuführen. Dabei soll geprüft werden, ob die implementierten Funktionen klar verständlich dargestellt sind. 
 
-* Ziel ist es, dass der Nutzer ein neues Projekt anlegt, darin eine neue Grabung erstellt und in dieser einen neuen Schnitt hinzufügt
+* Ziel ist es, dass der Nutzer ein neues _**PROJEKT**_ anlegt, darin eine neue _**GRABUNG**_ erstellt und in dieser einen neuen _**SCHNITT**_ hinzufügt
 
 ### 3. Schritt: Evaluation
 Im letzten Schritt des Interviews werden abschließende Fragen gestellt. Anhand dieser sollen Unklarheiten geklärt werden. 
