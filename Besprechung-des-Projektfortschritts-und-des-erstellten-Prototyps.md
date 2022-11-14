@@ -16,7 +16,6 @@ Funktionen im Git Wiki unter „Informationen zu den Vorgängerprojekten“
 * Klärung offener Fragen die bei der Erstellung des Prototyps aufgekommen sind
   * Fragen zur konkreten Einbindung des 3D Modells in das System müssen in Zusammenarbeit mit den Archäologen geklärt werden
 * Bisher kein Kontakt zu den Archäologen in Köln möglich
-* Nächstes Treffen: 21.11.2022 – 10 Uhr
 
 ***
 
