@@ -12,7 +12,7 @@
 
 > [Dokumentation der Meetings](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Meetings)
 
->> [10.10.2022: Kick-off](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
+>> [10.10.2022: Kick-off](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Kick-off)
 
 >> [24.10.2022: Vorträge über kontextbezogene Papers](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
 
