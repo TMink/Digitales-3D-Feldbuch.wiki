@@ -2,7 +2,7 @@
 
 [Digitales Feldbuch](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/Feldbuch)
 
-> [Dokumentation der Arbeitsergebnisse](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/Arbeitsergebnisse)
+> [Dokumentation der Arbeitsergebnisse](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Arbeitsergebnisse)
 
 >> [DATUM](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
 
