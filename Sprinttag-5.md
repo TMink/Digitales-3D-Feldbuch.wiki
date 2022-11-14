@@ -21,22 +21,13 @@ Im zweiten Schritt wird der Interviewte gebeten einen konkreten Ablauf im Protot
 Im letzten Schritt des Interviews werden abschließende Fragen gestellt. Anhand dieser sollen Unklarheiten geklärt werden. 
 
 * Der Nutzer wird gebeten, seinen Eindruck zum Prototypen in einem Satz zu formulieren. 
-
-_Layout:_
-
-_Durchführung:_
-
-_Erlernbarkeitsgrad:_
-
-_Hürden:_
+* Wie wurde der Nutzer zu bestimmten Entscheidungen motiviert?
 * Sind in der Nutzung Probleme aufgetreten / gab es Unklarheiten in der Bedienung?
 * Was ging nicht direkt aus den Funktionen hervor?
+* Welche Funktionen machten Probleme?
 * Über welche Systemfunktionen musste länger nachgedacht werden?
-
 * Welche Funktionen haben gefehlt / können ergänzt werden? 
 * Welche Elemente haben gefehlt / können ergänzt werden? 
-* Welche Funktionen machten Probleme?
-* Wie wurde der Nutzer zu bestimmten Entscheidungen motiviert?
 * Würde der Nutzer nach der Erstnutzung das System erneut nutzen oder ein anderes System wählen?
 
 
