@@ -1,6 +1,6 @@
 [Startseite](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki)
 
-[Informationen zu Vorgängerprojekten](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/Vorgängerprojekten)
+[Informationen zu Vorgängerprojekten](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/Vorgängerprojekte)
 
 > [Begrifflichkeiten](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Begrifflichkeiten)
 
