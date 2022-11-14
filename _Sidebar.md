@@ -22,6 +22,8 @@
 
 > [Sprinttag 4](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Sprinttag-4)
 
+> [Sprinttag 5](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Sprinttag-5)
+
 > [Offene Fragen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Offene-Fragen)
 
 [Prototyp - Dokumentation](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Dokumentation---Prototyp)
