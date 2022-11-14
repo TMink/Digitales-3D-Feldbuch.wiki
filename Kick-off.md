@@ -20,7 +20,8 @@
 * Strukturierung des Projekts soll nach der Einarbeitung in Form von Exposé und Zeitplan erfolgen (bis circa Mitte November)
 * Connected Papers als Ratschlag, um zusammenhängende Paper zum Themengebiet zu finden
 ***
-### Aufgabe bis zum nächsten Meeting: Sichtung und Einarbeitung bisheriger Ergebnisse und Paper
+### Aufgabe/-n bis zum nächsten Meeting
+* Sichtung und Einarbeitung bisheriger Ergebnisse und Paper
 * Paper/Themen sollen in Form von Seminarvorträgen präsentiert werden
   * Analyse der Paper und der darin erwähnten Paper
   * Kommentierte Folien sollen zusammengestellt werden
