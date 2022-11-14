@@ -5,6 +5,8 @@
 * Die Eindrücke des Interviewten werden vom Team protokolliert
 
 ### 2. Schritt: Aufgabe lösen
+* Der Nutzer wird dazu aufgefordert einen Ablauf im System durchzuführen 
+* Ziel ist es, dass der Nutzer ein neues Projekt anlegt, darin eine neue Grabung erstellt und in dieser einen neuen Schnitt hinzufügt
 
 ### 3. Schritt: Evaluation
 
