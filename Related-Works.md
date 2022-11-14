@@ -33,3 +33,9 @@ Die Plattform Immersia[[2]](https://github.com/TMink/Digitales-3D-Feldbuch-Proje
 ## FAIMS 3.0 Electronic Field Notebooks
 
 Bei FAIMS 3.0[[3]](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Quellenverzeichnis#3-faims-30-electronic-field-notebooks) handelt es sich um eine eine mobile open-source Plattform zur offline Datensammlung auf Android Endgeräten. Das Akronym **FAIMS** steht hierbei für **F**ield **A**cquired **I**nformation **M**anagement **S**ystem
+
+## ARCHAEORAMA: Proposing a multimodal application for the documentation of archaeological excavations in situ
+
+
+___
+#Weitere relevante Arbeiten
