@@ -9,7 +9,7 @@ _Binh Ngo, Torben Krause, Fabian Schlösser Vila, Cathrin Pape, Denis Anuschewsk
 ### Projekt II - Entwicklung (28. Oktober 2020)
 _Binh Ngo, Torben Krause, Fabio Schlösser Vila, Denis Anuschewski, Miriam Wiedmann, Hammadi Elloumi, Babak Sedaghat Tarigheh_
 
-### Projekt III - Evaluation
+### Projekt III - Evaluation (existiert nicht????)
 
 ## Masterarbeit Colonia4D (24. Juni 2020)
 _Fabian Büscher_
