@@ -48,5 +48,10 @@ Fragen für uns:
 
 ## Durchführung der Interviews
 
+| **Projekt**  | **Grabung** | **Schnitt** |
+| -------- | ----------- | ------------ |
+|  |  | 
+
+
 ## Wrap-Up
 Basierend auf den Erkenntnissen der Design Sprint Interviews können die Experten-Interviews im weiteren Projektverlauf ergänzt und verbessert werden. 
