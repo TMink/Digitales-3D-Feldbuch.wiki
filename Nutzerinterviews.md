@@ -3,11 +3,16 @@ Nutzerinterviews zum neuen Prototyp
 ## Ziele der Nutzerinterviews
 
 ## Setup der Nutzerinterviews
-### 1.Schritt: Think Aloud
+### 1. Schritt: Think Aloud
 Im ersten Schritt des Interviews wird der Interviewte dazu aufegfordert sich eigenständig durch den entwickelten Prototypen zu navigieren. Im Zuge dessen sollen die ersten unverfälschten Eindrücke des Nutzers festgehalten werden.
+* Dem Nutzer wird der Prototyp vorgelegt
+* Der Nutzer klickt sich eigenständig durch den Prototyp gibt seine Gedanken und Eindrücke
+* Die Eindrücke des Interviewten werden vom Team protokolliert
 
-### 2.Schritt: Aufgabe lösen
+### 2. Schritt: Aufgabe lösen
 Im zweiten Schritt wird der Interviewte gebeten einen konkreten Ablauf im Prototypen durchzuführen. Dabei soll geprüft werden, ob die implementierten Funktionen klar verständlich dargestellt sind.
+
+* Ziel ist es, dass der Nutzer ein neues _**PROJEKT**_ anlegt, darin eine neue _**GRABUNG**_ erstellt und in dieser einen neuen _**SCHNITT**_ hinzufügt
 
 ### 3.Schritt: Evaluation
 Im letzten Schritt des Interviews werden abschließende Fragen gestellt. Anhand dieser sollen Unklarheiten geklärt werden.
