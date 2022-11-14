@@ -23,6 +23,9 @@ Dieses Konzept soll in Projekt II implementiert werden.
 
 Es ist geplant, dass einzelne interessierte Teilnehmer an einer mehrwöchigen Lehr-Grabung im Archäologischen Park in Xanten teilnehmen können, um ihre Ergebnisse vor Ort anwenden und Evaluieren zu können.
 
+## Zeitplan
+[Zeitplan](https://github.com/users/TMink/projects/2/views/1?layout=board)
+
 
 
 
