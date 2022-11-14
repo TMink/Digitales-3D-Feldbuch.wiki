@@ -1,4 +1,7 @@
 ## Tagesplanung
+* Nutzerinterviews vorbereiten
+* Stakeholderanalyse
+* Wiki- und Dokumentationskonzept ausarbeiten
 ## Offene Fragen
 * Dürfen wir unterlagen von Vorgängern in Github übernehmen
 * Wie weit kann man Informationen zu Stakeholderanalyse etc. übernehmen (Kein Kontextwechsel des Projekts)
