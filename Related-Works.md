@@ -3,7 +3,7 @@
 ## Davor???!!?
 
 ## Projektarbeit (Projekt I, II, III)
-### Projekt I - Konzept
+### Projekt I - Konzept (~ März 2020)
 _Binh Ngo, Torben Krause, Fabian Schlösser Vila, Cathrin Pape, Denis Anuschewski_
 
 ### Projekt II - Entwicklung (28. Oktober 2020)
