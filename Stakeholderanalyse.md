@@ -7,5 +7,5 @@
 | 4 |  | | Interesse | Dauerhafte Verfügbarkeit | |
 | 4 |  | |  Interesse | Kein Verlust der Daten | |
 | 5 | Neue Nutzer | Einzelperson  | Interesse | Einfache Bedienung ohne Vorkenntnisse|3 |
-| 6 | 3D Modellierer | Einzelperson  | Anrecht | Schutz ihrer Dienstleistung (geistiges Eingentum) |3 |
+| 6 | 3D Modellierer | Einzelperson  | Anrecht | Schutz ihrer Dienstleistung (geistiges Eigentum) |3 |
 | 6 |  | |  Interesse | Dass es einfach ist die Daten ins Programm zu laden, dass sie richtig angezeigt werden und dass ihrer Arbeit gewürdigt wird.| |
