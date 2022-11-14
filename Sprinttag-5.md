@@ -37,3 +37,4 @@ Im letzten Schritt des Interviews werden abschließende Fragen gestellt. Anhand 
 ## Durchführung der Interviews
 
 ## Wrap-Up
+Basierend auf den Erkenntnissen der Design Sprint Interviews können die Experten-Interviews im weiteren Projektverlauf ergänzt und verbessert werden. 
