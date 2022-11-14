@@ -16,7 +16,7 @@
 
 >> [24.10.2022: Vorträge über kontextbezogene Papers](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
 
->> [07.11.2022](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
+>> [07.11.2022: Besprechung des Projektfortschritts und des erstellten Prototyps](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
 
 >> [28.11.2022: Stand der Analyse und Reaktivierung der Vorläufer-Projekte zum digitalen Feldbuch](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
 
