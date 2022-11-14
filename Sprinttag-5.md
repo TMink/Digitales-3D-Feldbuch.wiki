@@ -1,3 +1,6 @@
+## Ziele der Nutzerinterviews
+Mithilfe der Nutzerinterviews sollen Aussagen über die User Experience und die Usability getroffen werden können. Dabei soll ermittelt werden, ob Nutzern eine leichte Navigation durch das System möglich ist und ob ein technisches Vorwissen für die Nutzung der Anwendung gegeben sein muss. Es soll zudem geklärt werden, ob ein roter Faden in der Nutzung vorhanden ist und ob die Funktionen des Prototypen leicht verständlich sind. 
+
 ## Planung der Nutzerinterviews
 Für den im Designsprint erstellten Prototypen werden mehrere Nutzerinterviews durchgeführt.  Der Prototyp umfasst hierbei thematisch einen archäologischen Kontext. Leider war es nicht möglich, Experten dieses Anwendungsgebietes für diesen Zweck zu Rate zu ziehen, weswegen die Nutzerinterviews mit fachfremnden Personen durchgeführt werden. Aufgrund dessen kann es zu Kontextbezogenen Fragen kommen, welche sich im Gespräch mit Experten dieses Fachgebietes erübrigen würden. 
 
