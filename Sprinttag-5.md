@@ -30,10 +30,10 @@ _Durchführung:_
 _Erlernbarkeitsgrad:_
 
 _Hürden:_
-
 * Sind in der Nutzung Probleme aufgetreten / gab es Unklarheiten in der Bedienung?
 * Was ging nicht direkt aus den Funktionen hervor?
 * Über welche Systemfunktionen musste länger nachgedacht werden?
+
 * Welche Funktionen haben gefehlt / können ergänzt werden? 
 * Welche Elemente haben gefehlt / können ergänzt werden? 
 * Welche Funktionen machten Probleme?
