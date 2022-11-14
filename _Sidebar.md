@@ -1,5 +1,8 @@
 [Startseite](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki)
 
+[Informationen zu Vorgängerprojekten](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/Vorgängerprojekten)
+
+> [Begrifflichkeiten](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Begrifflichkeiten)
 
 > [Begrifflichkeiten](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Begrifflichkeiten)
 
@@ -8,7 +11,6 @@
 > [Funktionen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Funktionen)
 
 > [Anforderungen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Anforderungen)
-
 
 [Stakeholderanalyse](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Stakeholderanalyse)
 
