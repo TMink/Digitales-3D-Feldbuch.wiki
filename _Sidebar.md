@@ -4,9 +4,21 @@
 
 > [Dokumentation der Arbeitsergebnisse](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Arbeitsergebnisse)
 
->> [DATUM](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
+>> [14.10.2022](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
+
+>> [31.10.2022](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
+
+>> [14.10.2022](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
 
 > [Dokumentation der Meetings](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Meetings)
+
+>> [10.10.2022](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
+
+>> [24.10.2022](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
+
+>> [07.11.2022](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
+
+>> [28.11.2022](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
 
 > [Informationen zu Vorgängerprojekten](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Vorg%C3%A4ngerprojekte)
 
