@@ -14,7 +14,7 @@ _Binh Ngo, Torben Krause, Fabio Schlösser Vila, Denis Anuschewski, Miriam Wiedm
 ## Masterarbeit Colonia4D (24. Juni 2020)
 _Fabian Büscher_
 
-## Praxisprojekt & Bachelorarbeit
+## Praxisprojekt & Bachelorarbeit (August 2022)
 _Tobias Mink_
 
 ___
