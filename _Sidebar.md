@@ -30,8 +30,6 @@
 
 >> [Anforderungen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Anforderungen)
 
-> [Prototyp - Basierend auf Vorgängerprojekten](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Dokumentation---Prototyp)
-
 > [Nutzerinterviews](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Nutzerinterviews)
 
 > [Related Works](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Related-Works)
