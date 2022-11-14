@@ -13,7 +13,7 @@ Das VEAAR[[1]](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Qu
 
 ## Immersia
 
-Immersia[[2]](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Quellenverzeichnis#2-immersia-an-open-immersive-infrastructure-doing-archaeology-in-virtual-reality)
+Die Plattform Immersia[[2]](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Quellenverzeichnis#2-immersia-an-open-immersive-infrastructure-doing-archaeology-in-virtual-reality) ermöglicht den virtuellen Zugang zu zwei archäologischen Ausgrabungsstätten.
 
 
 ## FAIMS 3.0 Electronic Field Notebooks
