@@ -18,7 +18,7 @@
 
 >> [07.11.2022](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
 
->> [28.11.2022](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
+>> [28.11.2022: Stand der Analyse und Reaktivierung der Vorläufer-Projekte zum digitalen Feldbuch](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
 
 > [Informationen zu Vorgängerprojekten](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Vorg%C3%A4ngerprojekte)
 
