@@ -1,5 +1,3 @@
-## Hier können ganz viele tolle Quellen verlinkt werden
-
 
 ### [1] VEAAR: Virtual Environment for Archaeological Artefacts Restoration
 <details closed>
