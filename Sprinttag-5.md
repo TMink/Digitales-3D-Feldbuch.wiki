@@ -1,4 +1,6 @@
 ## Planung der Nutzerinterviews
+Für den im Designsprint erstellten Prototypen werden mehrere Nutzerinterviews durchgeführt.  Der Prototyp umfasst hierbei thematisch einen archäologischen Kontext. Leider war es nicht möglich, Experten dieses Anwendungsgebietes für diesen Zweck zu Rate zu ziehen, weswegen die Nutzerinterviews mit außenstehenden Personen durchgeführt werden. Aufgrund dessen kann es zu Kontextbezogenen Fragen kommen, welche sich im Gespräch mit Experten dieses Fachgebietes erübrigen würden. 
+
 ### 1. Schritt: Think Aloud
 Im ersten Schritt des Interviews wird der Interviewte dazu aufegfordert sich eigenständig durch den entwickelten Prototypen zu navigieren. Im Zuge dessen sollen die ersten unverfälschten Eindrücke des Nutzers festgehalten werden. 
 
