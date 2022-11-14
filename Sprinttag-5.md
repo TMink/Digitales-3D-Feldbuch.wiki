@@ -16,11 +16,16 @@ Im zweiten Schritt wird der Interviewte gebeten einen konkreten Ablauf im Protot
 
 * Ziel ist es, dass der Nutzer ein neues _**PROJEKT**_ anlegt, darin eine neue _**GRABUNG**_ erstellt und in dieser einen neuen _**SCHNITT**_ hinzufügt
 
+
 ### 3. Schritt: Evaluation
 Im letzten Schritt des Interviews werden abschließende Fragen gestellt. Anhand dieser sollen Unklarheiten geklärt werden. 
 
 * Der Nutzer wird gebeten, seinen Eindruck zum Prototypen in einem Satz zu formulieren. 
 * Sind in der Nutzung Probleme aufgetreten / gab es Unklarheiten in der Bedienung?
+* Was ging nicht direkt aus den Funktionen hervor?
+* Über welche Systemfunktionen musste länger nachgedacht werden?
+* Wie lange wurde für die einzelnen Abläufe gebraucht? (Frage für uns, nicht an den Nutzer)
+* Wie hätte man Abläufe schneller gestalten können? (Frage für uns, nicht an den Nutzer)
 
 
 
