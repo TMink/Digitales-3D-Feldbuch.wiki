@@ -37,6 +37,8 @@ Fragen für uns:
 
 
 ## Durchführung der Interviews
+Für die Durchführung der Interviews wurden 5(?) fachfremde Personen herangezogen. Die Ergebnisse der einzelnen Interviews werden im Folgenden anynom festgehalten. 
+
 ### Think Aloud
 
 ### Aufgabe
