@@ -30,6 +30,7 @@ Im letzten Schritt des Interviews werden abschließende Fragen gestellt. Anhand 
 * Welche Elemente haben gefehlt / können ergänzt werden? 
 * Welche Funktionen machten Probleme?
 * Wie wurde der Nutzer zu bestimmten Entscheidungen motiviert?
+* Würde der Nutzer nach der Erstnutzung das System erneut nutzen oder ein anderes System wählen?
 
 
 
