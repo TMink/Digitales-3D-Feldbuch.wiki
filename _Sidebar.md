@@ -6,7 +6,7 @@
 
 >> [14.10.2022](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
 
->> [31.10.2022](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
+>> [31.10.2022: Prototyp basierend auf Vorgängerprojekten](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
 
 >> [14.10.2022](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
 
