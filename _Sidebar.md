@@ -4,7 +4,7 @@
 
 > [Dokumentation der Arbeitsergebnisse](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Arbeitsergebnisse)
 
->> [14.10.2022](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
+>> [14.10.2022: Eigenständiges Bearbeiten von kontextbezogenen Papers](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
 
 >> [31.10.2022: Prototyp basierend auf Vorgängerprojekten](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Prototyp-basierend-auf-Vorg%C3%A4ngerprojekten)
 
