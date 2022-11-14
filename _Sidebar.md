@@ -1,56 +1,77 @@
 [Startseite](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki)
 
-[Digitales Feldbuch](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Feldbuch)
+## [Digitales Feldbuch](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Feldbuch)
 
-> [Dokumentation der Arbeitsergebnisse](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Arbeitsergebnisse)
+<details>
+<summary>Arbeitsergebnisse</summary>
 
->> [14.10.2022: Eigenständiges Bearbeiten von kontextbezogenen Papers](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Eigenst%C3%A4ndiges-Bearbeiten-von-kontextbezogenen-Papers)
+[14.10.2022: Eigenständiges Bearbeiten von kontextbezogenen Papers](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Eigenst%C3%A4ndiges-Bearbeiten-von-kontextbezogenen-Papers)
 
->> [31.10.2022: Prototyp basierend auf Vorgängerprojekten](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Prototyp-basierend-auf-Vorg%C3%A4ngerprojekten)
+[31.10.2022: Prototyp basierend auf Vorgängerprojekten](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Prototyp-basierend-auf-Vorg%C3%A4ngerprojekten)
 
->> [14.10.2022: Projektrahmen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Projektrahmen)
+[14.11.2022: Projektrahmen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Projektrahmen)
 
-> [Dokumentation der Meetings](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Meetings)
+</details>
 
->> [10.10.2022: Kick-off](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Kick-off)
 
->> [24.10.2022: Vorträge über kontextbezogene Papers](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Vortr%C3%A4ge-%C3%BCber-kontextbezogene-Papers)
 
->> [07.11.2022: Besprechung des Projektfortschritts und des erstellten Prototyps](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Besprechung-des-Projektfortschritts-und-des-erstellten-Prototyps)
+<details>
+<summary>Meetings</summary>
 
->> [28.11.2022: Stand der Analyse und Reaktivierung der Vorläufer-Projekte zum digitalen Feldbuch](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Stand-der-Analyse-und-Reaktivierung-der-Vorl%C3%A4ufer-Projekte-zum-digitalen-Feldbuch)
+[10.10.2022: Kick-off](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Kick-off)
 
-> [Informationen zu Vorgängerprojekten](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Vorg%C3%A4ngerprojekte)
+[24.10.2022: Vorträge über kontextbezogene Papers](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Vortr%C3%A4ge-%C3%BCber-kontextbezogene-Papers)
 
->> [Begrifflichkeiten](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Begrifflichkeiten)
+[07.11.2022: Besprechung des Projektfortschritts und des erstellten Prototyps](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Besprechung-des-Projektfortschritts-und-des-erstellten-Prototyps)
 
->> [Definitionen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Definitionen)
+[28.11.2022: Stand der Analyse und Reaktivierung der Vorläufer-Projekte zum digitalen Feldbuch](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Stand-der-Analyse-und-Reaktivierung-der-Vorl%C3%A4ufer-Projekte-zum-digitalen-Feldbuch)
 
->> [Funktionen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Funktionen)
+</details>
 
->> [Anforderungen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Anforderungen)
 
-> [Nutzerinterviews](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Nutzerinterviews)
 
-> [Related Works](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Related-Works)
+<details>
+<summary>Informationen zu Vorgängerprojekten</summary>
 
-> [Stakeholderanalyse](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Stakeholderanalyse)
+[Begrifflichkeiten](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Begrifflichkeiten)
 
-> [Anforderungsanalyse](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Anforderungsanalyse)
+[Definitionen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Definitionen)
 
-[Designsprint](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Designsprint-Dokumentation)
+[Funktionen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Funktionen)
 
-> [Sprinttag 1](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Sprinttag-1)
+[Anforderungen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Anforderungen)
 
-> [Sprinttag 2](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Sprinttag-2)
+</details>
 
-> [Sprinttag 3](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Sprinttag-3)
 
-> [Sprinttag 4](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Sprinttag-4)
 
-> [Sprinttag 5](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Sprinttag-5)
 
-> [Offene Fragen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Offene-Fragen)
+[Nutzerinterviews](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Nutzerinterviews)
 
-> [Quellenverzeichnis](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Quellenverzeichnis)
+[Related Works](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Related-Works)
+
+[Stakeholderanalyse](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Stakeholderanalyse)
+
+[Anforderungsanalyse](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Anforderungsanalyse)
+
+## [Designsprint](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Designsprint-Dokumentation)
+
+<details>
+<summary>Sprinttage</summary>
+
+[Sprinttag 1](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Sprinttag-1)
+
+[Sprinttag 2](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Sprinttag-2)
+
+[Sprinttag 3](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Sprinttag-3)
+
+[Sprinttag 4](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Sprinttag-4)
+
+[Sprinttag 5](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Sprinttag-5)
+
+</details>
+
+[Offene Fragen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Offene-Fragen)
+
+## [Quellenverzeichnis](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Quellenverzeichnis)
 
