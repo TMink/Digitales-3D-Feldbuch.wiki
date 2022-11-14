@@ -14,7 +14,6 @@ Im ersten Schritt des Interviews wird der Interviewte dazu aufegfordert sich eig
 ### 2. Schritt: Aufgabe lösen
 Im zweiten Schritt wird der Interviewte gebeten einen konkreten Ablauf im Prototypen durchzuführen. Dabei soll geprüft werden, ob die implementierten Funktionen klar verständlich dargestellt sind. 
 
-* Der Nutzer wird dazu aufgefordert einen Ablauf im System durchzuführen 
 * Ziel ist es, dass der Nutzer ein neues Projekt anlegt, darin eine neue Grabung erstellt und in dieser einen neuen Schnitt hinzufügt
 
 ### 3. Schritt: Evaluation
