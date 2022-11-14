@@ -43,6 +43,6 @@ journal = {Archeologia e Calcolatori}
 ### [3] FAIMS 3.0 Electronic Field Notebooks
 <details closed>
 <summary>Quellendetails</summary>
-<br> Macquarie University. (2022). FAIMS 3.0 Electronic Field Notebooks. [https://faims.edu.au/](https://faims.edu.au/)
+<br> Macquarie University. (2022). FAIMS 3.0 Electronic Field Notebooks. https://faims.edu.au/
 
 </details>
