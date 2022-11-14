@@ -16,7 +16,6 @@ Im zweiten Schritt wird der Interviewte gebeten einen konkreten Ablauf im Protot
 
 * Ziel ist es, dass der Nutzer ein neues _**PROJEKT**_ anlegt, darin eine neue _**GRABUNG**_ erstellt und in dieser einen neuen _**SCHNITT**_ hinzufügt
 
---> Tabelle machen, welcher Nutzer welche Teilfunktion hinbekommt und wer nicht
 
 ### 3. Schritt: Evaluation
 Im letzten Schritt des Interviews werden abschließende Fragen gestellt. Anhand dieser sollen Unklarheiten geklärt werden. 
