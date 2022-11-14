@@ -3,7 +3,13 @@
 ## Davor???!!?
 
 ## Projektarbeit (Projekt I, II, III)
+### Projekt I - Konzept
 _Binh Ngo, Torben Krause, Fabian Schlösser Vila, Cathrin Pape, Denis Anuschewski_
+
+### Projekt II - Entwicklung (28. Oktober 2020)
+_Binh Ngo, Torben Krause, Fabio Schlösser Vila, Denis Anuschewski, Miriam Wiedmann, Hammadi Elloumi, Babak Sedaghat Tarigheh_
+
+### Projekt III - Evaluation
 
 ## Masterarbeit Colonia4D
 _Fabian Büscher_
