@@ -6,7 +6,7 @@
 
 >> [DATUM](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
 
-> [Dokumentation der Mettings](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/Meetings)
+> [Dokumentation der Meetings](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/Meetings)
 
 > [Informationen zu Vorgängerprojekten](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Vorg%C3%A4ngerprojekte)
 
