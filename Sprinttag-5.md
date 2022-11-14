@@ -26,6 +26,10 @@ Im letzten Schritt des Interviews werden abschließende Fragen gestellt. Anhand 
 * Über welche Systemfunktionen musste länger nachgedacht werden?
 * Wie lange wurde für die einzelnen Abläufe gebraucht? (Frage für uns, nicht an den Nutzer)
 * Wie hätte man Abläufe schneller gestalten können? (Frage für uns, nicht an den Nutzer)
+* Welche Funktionen haben gefehlt / können ergänzt werden? 
+* Welche Elemente haben gefehlt / können ergänzt werden? 
+* Welche Funktionen machten Probleme?
+* Wie wurde der Nutzer zu bestimmten Entscheidungen motiviert?
 
 
 
