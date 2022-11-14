@@ -2,8 +2,10 @@
 Tobias Mink, Aileen Jurkosek, Julian Hardtung, Oliver Mertens
 
 ## Project Owner
-
 * Prof. Dr. Horst Stenzel 
+
+## Betreuer
+* Fabian Friedrichs
 
 ## Die Fragestellung und die Aufgaben dieses Semester
 Mit Unterstützung durch das Archäologische Institut der Universität zu Köln, Lehrstuhl Prof. Dr. Deschler-Erb, sind in mehreren Iterationen ein Framework und weitere Bausteine zur fortlaufenden on-site-Dokumentation von archäologischen Ausgrabungen entstanden, insbesondere:
