@@ -18,7 +18,7 @@
 
 >> [07.11.2022: Besprechung des Projektfortschritts und des erstellten Prototyps](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Besprechung-des-Projektfortschritts-und-des-erstellten-Prototyps)
 
->> [28.11.2022: Stand der Analyse und Reaktivierung der Vorläufer-Projekte zum digitalen Feldbuch](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/DATUM)
+>> [28.11.2022: Stand der Analyse und Reaktivierung der Vorläufer-Projekte zum digitalen Feldbuch](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Stand-der-Analyse-und-Reaktivierung-der-Vorl%C3%A4ufer-Projekte-zum-digitalen-Feldbuch)
 
 > [Informationen zu Vorgängerprojekten](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Vorg%C3%A4ngerprojekte)
 
