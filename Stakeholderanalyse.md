@@ -1,11 +1,6 @@
-| **Nummer** | **Beschreibung**  | **Benutzergruppe**  |**Beziehung zum System** | **Grund** | **Priorität <br> (1 - 5)** |
-| -------- | ----------- | ------------ | ------------ | ------------ |------------ |
-| 1 | Projektentwickler  | Einzelperson | Anteil |  |2 |
-| 2 | Productowner | Einzelperson  | Interesse | Zusammenarbeit mit Univ. Köln | 4|
-| 3 | TH Köln | Organisation | Interesse | Zusammenarbeit mit Univ. Köln |4 |
-| 4 | Nutzer - Archäologen | Einzelperson  | Anrecht | Schutz ihrer persönlichen Daten |3 |
-| 4 |  | | Interesse | Dauerhafte Verfügbarkeit | |
-| 4 |  | |  Interesse | Kein Verlust der Daten | |
-| 5 | Neue Nutzer | Einzelperson  | Interesse | Einfache Bedienung ohne Vorkenntnisse|3 |
-| 6 | 3D Modellierer | Einzelperson  | Anrecht | Schutz ihrer Dienstleistung (geistiges Eigentum) |3 |
-| 6 |  | |  Interesse | Dass es einfach ist die Daten ins Programm zu laden, dass sie richtig angezeigt werden und dass ihrer Arbeit gewürdigt wird.| |
+| **Nummer** | **Primärer Stakeholder**  | **Beschreibung** | **Benutzergruppe** |**Beziehung zum System** | **Objektbereich** | **Erfordernis/Erwartung** |
+| -------- | ----------- | ------------ | ------------ | ------------ |------------ | ------------ |
+| 1 | Schnittleitende| Schnittleitende sind Grabungsteilnehmende, welche/r die Verantwortung für einen Schnitt übernimmt. Die Schnittleitung führt zusätzlich zu der normalen Dokumentation ein Grabungstagebuch. In dem Grabungstagebuch werden jeden Tag Informationen festgehalten, die den Schnitt und den Fortschritt dessen beschreiben.  | Einzelperson | Interesse/Anrecht| System/Merkmale |Durchführung der Grabungsarbeiten <br> Verantwortung für einen Schnitt <br> Dokumentation von Funden Befunden und Proben |
+| 2 | Grabungsleitende| Die Grabungsleitung wird von einer oder mehreren Personen übernommen. Ihr obliegt die Verantwortung für den Ablauf der Grabung hat. So werden von den Grabungsleitenden alle Arbeiten koordiniert.  | Einzelperson  | Interesse/Anrecht| System/Merkmale | Koordination der Grabungsarbeiten <br> Verpflegung von Beteiligten <br> Unterkunft für Beteiligte sichern <br> Lehrauftrag <br> Verantwortung für alle Schnitte |
+| 3 | Grabungsteilnehmende | Grabungsteilnehmende sind alle Personen, die sich während einer Archäologischen Grabung am Grabungsort befinden und an der Arbeit beteiligt sind. | Einzelperson| Interesse/Anrecht| System/Merkmale |Durchführung der Grabungsarbeiten  <br> Dokumentation von Funden Befunden und Proben  |
+| 4 | Grabungstechniker | Grabungstechniker/-innen übernehmen die technische Leitung einer Grabung. Unter anderem überwachen sie Grabungsdokumentation, -vermessung und alle digitalen Verfahren, z.B. GIS.  | Einzelperson  | Interesse/Anrecht| System/Merkmale | Tachymeterdaten in Geoinformationssysteme einspeisen  <br> Geoinformationssysteme verwenden  <br> Drohnenbilder erzeugen <br> SFM durchführen <br> Dokumentation  <br> Anleitung und Kontrolle der Teilnehmenden  |
