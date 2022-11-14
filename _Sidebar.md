@@ -1,4 +1,4 @@
-## [Startseite](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Startseite)
+## [Startseite](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Home)
 
 ## [Digitales Feldbuch](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Feldbuch)
 
