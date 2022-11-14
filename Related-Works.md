@@ -2,11 +2,11 @@
 
 ## Davor???!!?
 
-## Projektarbeit (Projekt I, II, III)
+## Projektarbeit _Projekt I, II, III_ (Binh Ngo, Torben Krause, Fabian Schlösser Vila, Cathrin Pape, Denis Anuschewski)
 
-## Masterarbeit Colonia4D
+## Masterarbeit Colonia4D (Fabian Büscher)
 
-## Praxisprojekt & Bachelorarbeit Tobias Mink
+## Praxisprojekt & Bachelorarbeit (Tobias Mink)
 
 ___
 # Alternative Feldbuchsysteme
