@@ -11,7 +11,7 @@
 
 [14.11.2022: Projektrahmen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Projektrahmen)
 
-[21.11.2022: Projektrahmen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Projektrahmen)
+[21.11.2022: Projektrahmen](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Exposé)
 
 </details>
 
