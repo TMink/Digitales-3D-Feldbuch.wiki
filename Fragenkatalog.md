@@ -1,4 +1,3 @@
-# Fragenkatalog
 Meeting am 08.12.2022 im Archäologischen Institut in Köln
 
 ### Workflow einer Ausgrabung
