@@ -58,6 +58,8 @@
 
 [Fragenkatalog](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Fragenkatalog)
 
+[Exposé](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Exposé)
+
 ## [Designsprint](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Designsprint-Dokumentation)
 
 <details>
