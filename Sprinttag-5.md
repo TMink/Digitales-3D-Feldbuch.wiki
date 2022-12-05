@@ -140,4 +140,4 @@ _Ergebnisse aus den Fragen für uns:_
 
 
 ## Wrap-Up
-Basierend auf den Erkenntnissen der Design Sprint Interviews können die Experten-Interviews im weiteren Projektverlauf ergänzt und verbessert werden. 
+Basierend auf den Erkenntnissen der Design Sprint Interviews können die Experten-Interviews im weiteren Projektverlauf ergänzt und verbessert werden. Es konnte herauskristallisiert werden, welche bestehenden Funktionen und Design Entscheidungen weiterhin bestehen sollten, und an welchen Stellen Funktionen ergänzt oder besser dargestellt werden sollten. 
