@@ -41,14 +41,35 @@ Für die Durchführung der Interviews wurden 5 fachfremde Personen herangezogen.
 
 ### Think Aloud
 _Nutzer 1:_
+* Gute Einteilung von Informationen
+* Minimalistisches Design 
+* Bilder bei Grabungsübersichten teils etwas klein/schwer zu erkennen 
 
 _Nutzer 2:_
+* Ansprechendes Design
+* Viele Verschiedene Informationen auf einmal/zu viele 
+* Informationen sind teils etwas unübersichtlich dargestellt 
+* Ist von Anfang an eine Karte bei der Projektübersicht drin? 
+* Slider können nicht bewegt werden 
 
 _Nutzer 3:_
+* Gibt es einen Dark Mode?
+* Kann das Profil bearbeitet werden?
+* Stimmige Farbwahl
+* Herausstechende Farbwahl bei der 3D-Übersicht
+* Wenn man auf Schnitte klickt und dann wieder auf Grabungsinfos ist die Seite leer/nicht mit Informationen gefüllt
+* Was genau kann man bei der Grabungsübersicht suchen?
 
 _Nutzer 4:_
+* Es kann nicht auf alle Buttons gedrückt werden
+* Profil kann nicht bearbeitet werden
+* Besonders bei Grabungs- und Projektübersicht sind viele Informationen dargestellt
+* Es sind realistische Informationstexte dargestellt
 
 _Nutzer 5:_
+* Gute und nachvollziehbare Einteilung
+* Schlüssige Darstellung von Informationen
+* Bild bei Grabungsübersicht schwer zu erkennen/sehr klein/kann nicht größer gemacht werden
 
 
 ### Aufgabe
