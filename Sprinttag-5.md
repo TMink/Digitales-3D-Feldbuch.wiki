@@ -87,34 +87,34 @@ Die Aufgabe ist in drei Schritte unterteilt (Anlegen eines neuen Projekts, Anleg
 ### Evaluation
 _Nutzer 1:_
 
-Das Design des Prototypen ist minimalistisch gehalten, wodurch die verschiedenen Möglichkeiten zum Anlegen von Projekten/Grabungen/etc. leicht zu verstehen sind. 
-Durch eine überschaubare Menge an Buttons war deutlich, welche gedrückt werden können und welche mich zu weiteren Funktionen leiten 
-Teils unklar, warum manche Funktionen genutzt werden können und manche nicht
+* Das Design des Prototypen ist minimalistisch gehalten, wodurch die verschiedenen Möglichkeiten zum Anlegen von Projekten/Grabungen/etc. leicht zu verstehen sind. 
+* Durch eine überschaubare Menge an Buttons war deutlich, welche gedrückt werden können und welche mich zu weiteren Funktionen leiten 
+* Teils unklar, warum manche Funktionen genutzt werden können und manche nicht
 
 _Nutzer 2:_
 
-Man kann den Aufbau nachvollziehen, aber die Verzweigung von Unterkategorien ist unübersichtlich
-Teilweise war nicht ganz deutlich, was gedrückt werden kann und was nicht, weswegen ausprobiert wurde welcher Klick mich weiter bringt
-Es können keine eigenen Informationen eingetragen werden 
+* Man kann den Aufbau nachvollziehen, aber die Verzweigung von Unterkategorien ist unübersichtlich
+* Teilweise war nicht ganz deutlich, was gedrückt werden kann und was nicht, weswegen ausprobiert wurde welcher Klick mich weiter bringt
+* Es können keine eigenen Informationen eingetragen werden 
 
 _Nutzer 3:_
 
-Schönes Layout und gut durchdacht, dennoch gibt es noch viel zu verbessern.
-Dadurch, dass nicht alle Buttons gedrückt werden konnten wurde man in eine bestimmte Richtung geleitet welche Funktionen man ausführen kann
-Verwirrung bei Grabungs- und Schnittübersicht – wenn man von dort zurückgeht kommt man teilweise auf eine andere Seite als vorher
+* Schönes Layout und gut durchdacht, dennoch gibt es noch viel zu verbessern.
+* Dadurch, dass nicht alle Buttons gedrückt werden konnten wurde man in eine bestimmte Richtung geleitet welche Funktionen man ausführen kann
+* Verwirrung bei Grabungs- und Schnittübersicht – wenn man von dort zurückgeht kommt man teilweise auf eine andere Seite als vorher
 
 _Nutzer 4:_
 
-Der Prototyp stellt viele verschiedene Funktionen übersichtlich da und ist leicht verständlich.
-Bild in Projektübersicht (und sonst wo): Aus der Gewohnheit heraus wollt ich das Bild vergrößern
-Projektübersicht (neues Projekt): Hat jedes projekt von Anfang an ein Bild eingespeichert
+* Der Prototyp stellt viele verschiedene Funktionen übersichtlich da und ist leicht verständlich.
+* Bild in Projektübersicht (und sonst wo): Aus der Gewohnheit heraus wollt ich das Bild vergrößern
+* Projektübersicht (neues Projekt): Hat jedes projekt von Anfang an ein Bild eingespeichert
 
 _Nutzer 5:_
 
-Sieht noch ziemlich unfertig aus, aber das Grundkonzept dahinter ist verständlich.
-Grabungsübersicht: Ich habe direkt auf schnitte geklickt, da "Grabung Infos" blau hinterlegt war
-Projektübersicht: Ich wollte die Informationen anklicken um zu schauen, ob man diese ändern kann
-Projektübersicht (neues Projekt): Ich wusste nicht, was ich unter dem Bild suchen soll, oder wofür der bereich überhaupt ist.
+* Sieht noch ziemlich unfertig aus, aber das Grundkonzept dahinter ist verständlich.
+* Grabungsübersicht: Ich habe direkt auf schnitte geklickt, da "Grabung Infos" blau hinterlegt war
+* Projektübersicht: Ich wollte die Informationen anklicken um zu schauen, ob man diese ändern kann
+* Projektübersicht (neues Projekt): Ich wusste nicht, was ich unter dem Bild suchen soll, oder wofür der bereich überhaupt ist.
 
 ## Wrap-Up
 Basierend auf den Erkenntnissen der Design Sprint Interviews können die Experten-Interviews im weiteren Projektverlauf ergänzt und verbessert werden. 
