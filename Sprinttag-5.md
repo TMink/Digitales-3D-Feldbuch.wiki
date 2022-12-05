@@ -91,6 +91,9 @@ _Nutzer 1:_
 * Durch eine überschaubare Menge an Buttons war deutlich, welche gedrückt werden können und welche mich zu weiteren Funktionen leiten 
 * Teils unklar, warum manche Funktionen genutzt werden können und manche nicht
 * Müssen alle Felder ausgefüllt werden?
+* Schnitte in Grabung eines neuen Projekts: Wenn eine Grabung in einem neuen projekt angeelgt wird, sind bereits schnitte vorhanden.
+* Projektübersicht (Bild): Es war nicht direkt verständlich, dass ein Zusammenhang zwischen den Markern auf dem Bild und den daraunter aufgeführten Begriffen besteht.
+* zu ergänzende Funktionen: Projektübersicht (vergrößern, Marker setzen), Löschen eines 3D-Modells
 
 _Nutzer 2:_
 
@@ -98,6 +101,8 @@ _Nutzer 2:_
 * Teilweise war nicht ganz deutlich, was gedrückt werden kann und was nicht, weswegen ausprobiert wurde welcher Klick mich weiter bringt
 * Es können keine eigenen Informationen eingetragen werden 
 * Kann ich jedes feld mit neuen Informationen füllen?
+* Menü: "Startseite" und "Einstellungen" hatten keine Funktion
+* zu ergänzende Funktionen: schnelleren Wechsel zwischen den einzelnen Unterkategorien ermöglichen, Möglichkeit zum Anlegen eigener Beispieldaten
 
 _Nutzer 3:_
 
@@ -105,6 +110,8 @@ _Nutzer 3:_
 * Dadurch, dass nicht alle Buttons gedrückt werden konnten wurde man in eine bestimmte Richtung geleitet welche Funktionen man ausführen kann
 * Verwirrung bei Grabungs- und Schnittübersicht – wenn man von dort zurückgeht kommt man teilweise auf eine andere Seite als vorher
 * Es ist nicht auf Anhieb deutlich geworden, dass man die 3D-Ansicht vergrößern kann 
+* 3D-Ansicht: Kommt man von hier aus immer wieder zurück zur Grabungsübersicht? Ist das so gewollt?
+* zu ergänzende Funktionen: Verschiedene Funktionen bei der 3D-Ansicht
 
 _Nutzer 4:_
 
@@ -112,6 +119,8 @@ _Nutzer 4:_
 * Bild in Projektübersicht (und sonst wo): Aus der Gewohnheit heraus wollt ich das Bild vergrößern
 * Projektübersicht (neues Projekt): Hat jedes projekt von Anfang an ein Bild eingespeichert
 * Der Zusammenhang von einer Grabung und Schnitten etwas unklar
+* Anlegen eines neuen Schnitts vom Sinn her nicht ganz klar geworden 
+* zu ergänzende Funktionen: Vergrößerung des Bildes bei der Grabungsübersicht, Vergrößerung der Kartensansicht
 
 _Nutzer 5:_
 
@@ -120,6 +129,13 @@ _Nutzer 5:_
 * Projektübersicht: Ich wollte die Informationen anklicken um zu schauen, ob man diese ändern kann
 * Projektübersicht (neues Projekt): Ich wusste nicht, was ich unter dem Bild suchen soll, oder wofür der bereich überhaupt ist.
 * Kann ich im nachhinein noch Änderungen vornehmen?
+* zu ergänzende Funktionen: bearbeitung des Nutzerprofils, Mehr Beispielprojekte
+
+
+_Ergebnisse aus den Fragen für uns:_ 
+* Durch die vereinzelt eingeschränkte Nutzung des Systems, kam es zu Verwirrungen. Diese schränken die Nutzer allerdings nur bedingt ein und stellt in der freien Erkundungsphase des Systems größere probleme dar.
+* Eine bessere präsentation von Subkategorien hätte die Orientierung im System verbessern können.
+
 
 ## Wrap-Up
 Basierend auf den Erkenntnissen der Design Sprint Interviews können die Experten-Interviews im weiteren Projektverlauf ergänzt und verbessert werden. 
