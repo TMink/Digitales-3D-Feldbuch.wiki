@@ -85,6 +85,8 @@ Die Aufgabe ist in drei Schritte unterteilt (Anlegen eines neuen Projekts, Anleg
 | 5 |  ✓| ✓ |✓ |
 
 ### Evaluation
+Für die Evaluation wurden die Antworten auf die einzelnen vorher definierten Fragen Stichpunktartig für die einzelnen Nutzer notiert. Redundante Informationen wurden hierbei stellenweise nur einmal aufgeführt. 
+
 _Nutzer 1:_
 
 * Das Design des Prototypen ist minimalistisch gehalten, wodurch die verschiedenen Möglichkeiten zum Anlegen von Projekten/Grabungen/etc. leicht zu verstehen sind. 
