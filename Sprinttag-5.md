@@ -37,7 +37,7 @@ Fragen für uns:
 
 
 ## Durchführung der Interviews
-Für die Durchführung der Interviews wurden 5 fachfremde Personen herangezogen. Die Ergebnisse der einzelnen Interviews werden im Folgenden anynom festgehalten. 
+Für die Durchführung der Interviews wurden 5 fachfremde Personen herangezogen. Die Ergebnisse der einzelnen Interviews werden im Folgenden anynom festgehalten. Die Ergebnisse wurden in Stichpunkten notiert.
 
 ### Think Aloud
 _Nutzer 1:_
@@ -73,6 +73,8 @@ _Nutzer 5:_
 
 
 ### Aufgabe
+Die Aufgabe ist in drei Schritte unterteilt (Anlegen eines neuen Projekts, Anlegen einer neuen Grabung und anschließend Anlegen eines neuen Schnitts). Folgend wurde dokumentiert, ob es den Nutzern gelang die einzelnen Schritte zu vollenden oder nicht.
+
 
 | **Nutzer** | **Projekt**  | **Grabung** | **Schnitt** |
 | -------- | ----------- | ------------ | ------------ |
