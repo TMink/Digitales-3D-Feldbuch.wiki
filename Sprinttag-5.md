@@ -86,14 +86,19 @@ Die Aufgabe ist in drei Schritte unterteilt (Anlegen eines neuen Projekts, Anleg
 
 ### Evaluation
 _Nutzer 1:_
+Das Design des Prototypen ist minimalistisch gehalten, wodurch die verschiedenen Möglichkeiten zum Anlegen von Projekten/Grabungen/etc. leicht zu verstehen sind. 
 
 _Nutzer 2:_
+Man kann den Aufbau nachvollziehen, aber die Verzweigung von Unterkategorien ist unübersichtlich
 
 _Nutzer 3:_
+Schönes Layout und gut durchdacht, dennoch gibt es noch viel zu verbessern.
 
 _Nutzer 4:_
+Der Prototyp stellt viele verschiedene Funktionen übersichtlich da und ist leicht verständlich.
 
 _Nutzer 5:_
+Sieht noch ziemlich unfertig aus, aber das Grundkonzept dahinter ist verständlich.
 
 ## Wrap-Up
 Basierend auf den Erkenntnissen der Design Sprint Interviews können die Experten-Interviews im weiteren Projektverlauf ergänzt und verbessert werden. 
