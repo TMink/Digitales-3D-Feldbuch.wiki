@@ -37,7 +37,7 @@ Fragen für uns:
 
 
 ## Durchführung der Interviews
-Für die Durchführung der Interviews wurden 5 fachfremde Personen herangezogen. Die Ergebnisse der einzelnen Interviews werden im Folgenden anynom festgehalten. Die Ergebnisse wurden in Stichpunkten notiert.
+Für die Durchführung der Interviews wurden 5 fachfremde Personen herangezogen. Die Ergebnisse der einzelnen Interviews werden im Folgenden anynom festgehalten. Die Ergebnisse wurden in Stichpunkten notiert. Redundante Informationen wurden hierbei stellenweise nur einmal aufgeführt.
 
 ### Think Aloud
 _Nutzer 1:_
@@ -85,7 +85,7 @@ Die Aufgabe ist in drei Schritte unterteilt (Anlegen eines neuen Projekts, Anleg
 | 5 |  ✓| ✓ |✓ |
 
 ### Evaluation
-Für die Evaluation wurden die Antworten auf die einzelnen vorher definierten Fragen Stichpunktartig für die einzelnen Nutzer notiert. Redundante Informationen wurden hierbei stellenweise nur einmal aufgeführt. 
+Für die Evaluation wurden die Antworten auf die einzelnen vorher definierten Fragen Stichpunktartig für die einzelnen Nutzer notiert.
 
 _Nutzer 1:_
 
