@@ -28,6 +28,8 @@
 
 [28.11.2022: Stand der Analyse und Reaktivierung der Vorläufer-Projekte zum digitalen Feldbuch](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Stand-der-Analyse-und-Reaktivierung-der-Vorl%C3%A4ufer-Projekte-zum-digitalen-Feldbuch)
 
+[08.12.2022: Gespräche mit Herrn Deschler-Erb im Archäologischem Institut Köln](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Gespräche-mit-Herrn-Deschler-Erb-im-Archäologischem-Institut-Köln)
+
 </details>
 
 
