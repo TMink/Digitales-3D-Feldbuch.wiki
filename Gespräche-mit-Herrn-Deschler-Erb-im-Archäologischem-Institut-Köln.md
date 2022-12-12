@@ -1,6 +1,6 @@
 ### Datum : 08.10.2022
 ### Ort : Archäologisches Institut Köln
-### Teilnehmer : Oliver Mertens, Tobias Mink, Julian Hardtun, Aileen Jurkosek, Fabian Friedrichs, Prof. Dr. Horst Stenzel, Prof. Dr. Eckhard Deschler-Erb
+### Teilnehmer : Oliver Mertens, Tobias Mink, Fabian Friedrichs, Prof. Dr. Horst Stenzel, Prof. Dr. Eckhard Deschler-Erb
 
 ***
 
