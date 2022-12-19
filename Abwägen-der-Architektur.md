@@ -33,3 +33,4 @@ Herausarbeiten von möglichen Libraries, welche zur Gestaltung des Front-/Backen
   * Beispiel von bereits umgesetzten Funktionen sind bereits vorhanden
 
 ## Offene Fragen
+* Kann man einen Server über das TH-Netzwerk erstellen?
