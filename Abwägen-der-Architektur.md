@@ -8,9 +8,9 @@
 
 ### DB
 * CouchDB/PouchDB
-** Skaliert gut für große Daten im mobilen
+  * Skaliert gut für große Daten im mobilen
 * MySQL
-** Nicht sinnvoll, da keine großen Abhängigkeiten vorhanden sind
+  * Nicht sinnvoll, da keine großen Abhängigkeiten vorhanden sind
 * MongoDB 
 
 ### Backend
@@ -18,16 +18,16 @@
 
 ### Frontend
 * Cordova
-** Wurde von Vorgänger Benutzt (Code vorhanden)
+  * Wurde von Vorgänger Benutzt (Code vorhanden)
 * Flutter
 
 ### Libraries
 * ArcGIS (no .obj)
-** Speziell für den Bereich entwickelt
-** Limitierte kostenfreie Nutzung
+  * Speziell für den Bereich entwickelt
+  * Limitierte kostenfreie Nutzung
 * three.js
-** Bietet Möglichkeiten zur manipulation von 3D-Modellen
-** open source
-** Beispiel von bereits umgesetzten Funktionen sind bereits vorhanden
+  * Bietet Möglichkeiten zur manipulation von 3D-Modellen
+  * open source
+  * Beispiel von bereits umgesetzten Funktionen sind bereits vorhanden
 
 ## Offene Fragen
