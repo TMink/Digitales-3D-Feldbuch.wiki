@@ -1,4 +1,5 @@
 ## Tagesplanung
+Herausarbeiten von möglichen Libraries, welche zur Gestaltung des Front-/Backends genutzt werden können
 
 ## Architektur
 
