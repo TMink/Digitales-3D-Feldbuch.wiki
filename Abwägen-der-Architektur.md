@@ -6,6 +6,7 @@ Herausarbeiten von möglichen Libraries, welche zur Gestaltung des Front-/Backen
 ### Serverhost
 * AWS
 * TH?
+  * Vielleicht könnte man einen Server über das TH-Netzwerk erstellen 
 
 ### DB
 * CouchDB/PouchDB
