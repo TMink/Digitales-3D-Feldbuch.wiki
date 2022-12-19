@@ -13,7 +13,7 @@
 
 [21.11.2022: Exposé](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Exposé-formulieren)
 
-[21.11.2022: Abwägen der Architektur](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Abwägen-der-Architektur)
+[19.12.2022: Abwägen der Architektur](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Abwägen-der-Architektur)
 
 </details>
 
