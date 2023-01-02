@@ -28,7 +28,7 @@ Herausarbeiten von möglichen Libraries, welche zur Gestaltung des Front-/Backen
   * Speziell für den Bereich entwickelt
   * Limitierte kostenfreie Nutzung
 * three.js
-  * Bietet Möglichkeiten zur manipulation von 3D-Modellen
+  * Bietet Möglichkeiten zur Manipulation von 3D-Modellen
   * open source
   * Beispiel von bereits umgesetzten Funktionen sind bereits vorhanden
 
