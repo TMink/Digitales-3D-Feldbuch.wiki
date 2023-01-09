@@ -15,6 +15,8 @@
 
 [19.12.2022: Abwägen der Architektur](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Abwägen-der-Architektur)
 
+[02.01.2023: Datenmodelle](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/02.01.2023:-Datenmodelle)
+
 </details>
 
 
