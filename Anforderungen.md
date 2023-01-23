@@ -16,9 +16,9 @@ Im Rahmen des Projekts _Colonia4D_ wurden folgende Anforderungen für die zu ers
 * Das System muss fähig sein, die Koordinatenachsen darzustellen.
 
 ## Leistungs-/ Begeisterungsfaktoren
-* Das System muss die Möglichkeit bieten, den Fundort der Funde über Positionskoordinaten aus Tachymeterdaten referenzieren.
+* Das System muss die Möglichkeit bieten, den Fundort der Funde über Positionskoordinaten aus Tachymeterdaten zu referenzieren.
 * Das System sollte die Möglichkeit bieten, mehrere Schnitte einer Ausgrabungsstellen zuzuordnen.
-* Das System muss fähig sein sein, seine Funktionen auf verschiedenen Betriebssystemen (Windows, Android) auszuführen zu können.
+* Das System muss fähig sein, seine Funktionen auf verschiedenen Betriebssystemen (Windows, Android) auszuführen zu können.
 * Das System muss die Möglichkeit bieten, ohne konstante Internetverbindung Funde und Ausgrabungsstätte einsehen und bearbeiten zu können.
 * Das System muss fähig sein, bei fehlender Verbindung zum Server die Synchronisation zu verschieben.
 * Das System muss fähig sein, das 3D-Modell und die zugehörigen Annotationen in Echtzeit zu verarbeiten.
