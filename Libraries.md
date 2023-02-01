@@ -1,4 +1,4 @@
-## Three.js
+# Three.js
 * Genutzte Sprache: JavaScript/Typescript
 * Laden von Modellen über integrierten OBJLoader
 * Mesh wird automatisch aus Point Clouds generiert
@@ -6,30 +6,18 @@
 * Gute Dokumentation im Internet vorhanden
 * Darstellung über WebGL
 ### Material
-* Transparenz
-  * .transparent
-* Sichtbarkeit/Deckkraft
-  * .visibility/.opacity
-* Funktion zum Schneiden mit einer Fläche
-  * .clippingShadows
-* Schatten
-  * .shadowSite
-  * .clipShadows
-* Wechsel zwischen Texturen und Farbe
-  * .colorWrite
-* Zuweisung eines Namens zur besseren Unterscheidung
-  * .name
-* GPU freigeben
-  * .dispose
+* Transparenz (.transparent)
+* Sichtbarkeit/Deckkraft (.visibility/.opacity)
+* Funktion zum Schneiden einer Fläche (.clippingShadows)
+* Schatten (.shadowSite/ .clipShdows)
+* Wechsel zwischen Texturen und Farbe (.colorWrite)
+* Zuweisung eines Namens zu besseren Unterscheidung (.name)
+* GPU freigeben (.dispose)
 ### Geometries
-* 
+* Platzhalter für Funde (Box, Plane, etc.)
 ### Loader/Exporter
-* OBJLoader
-* MTLLoader
-* TextureLoader
-### Math
-* Frustum
-* Vector 2/3/4
+* Laden von Wavefront Objecten (OBJLoader/MTLLoader)
+* Laden von Texturen (TextureLoader)
 ### Renderers
 * WebGLRenderer
 ### Controls
@@ -39,5 +27,3 @@
 * PointLight
 * DirectionalLight
 * AmbientLight
-### GUI
-* 
