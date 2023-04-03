@@ -2,6 +2,8 @@
 
 ## [Digitales Feldbuch P2](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Digitales-Feldbuch)
 
+[Commit Message](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Commit)
+
 [Arbeitsteilung](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Arbeitsteilung)
 
 <details>
