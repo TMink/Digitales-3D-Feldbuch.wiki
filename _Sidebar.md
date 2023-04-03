@@ -7,6 +7,7 @@
 <details>
 <summary>Protokolle</summary>
 
+[03.04.2023: Arbeitsaufteilung](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-2-/wiki/03.04.2023---Arbeitsaufteilung)
 
 </details>
 
