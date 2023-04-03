@@ -19,5 +19,7 @@
 
 `fix #xxx` <-- Links to an issue on the repository
 
+`fix backend class Excavations #013`
+
 
 ### Everything easier with [Github Desktop](https://desktop.github.com/)
