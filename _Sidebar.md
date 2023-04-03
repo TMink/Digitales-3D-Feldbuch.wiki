@@ -5,6 +5,12 @@
 [Arbeitsteilung](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Arbeitsteilung)
 
 <details>
+<summary>Protokolle</summary>
+
+
+</details>
+
+<details>
 <summary>P1 WS 22/23</summary>
 
 <details>
