@@ -7,7 +7,7 @@
 * maybe a bit more description in 1–3 words (anything more than that goes in the commit description)
 * the commit description gives further details - use it!
 
-**" add / delete / fix / init / change etc. something "**
+ Think "This commit will _* the commit message *_ to the code" 
 
 ## Examples:
 
