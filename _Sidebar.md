@@ -1,6 +1,11 @@
 ## [Startseite](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki)
 
-## [Digitales Feldbuch](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Digitales-Feldbuch)
+## [Digitales Feldbuch P2](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Digitales-Feldbuch)
+
+[Arbeitsteilung](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Arbeitsteilung)
+
+<details>
+<summary>P1 WS 22/23</summary>
 
 <details>
 <summary>Arbeitsergebnisse</summary>
@@ -87,3 +92,4 @@
 
 ## [Quellenverzeichnis](https://github.com/TMink/Digitales-3D-Feldbuch-Projekt-1-/wiki/Quellenverzeichnis)
 
+</details>
