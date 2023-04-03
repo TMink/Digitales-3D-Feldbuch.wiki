@@ -1,6 +1,6 @@
 | Bereich  | Julian | Tobias | Aileen | Oliver | Methusshan | Robert |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Frontend  | X | | | | | |
+| Frontend  | X | | X | | | |
 | Backend  | X | | | | | |
 | CouchDb | X | | | | | |
 | PouchDb | X | | | | | |
