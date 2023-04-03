@@ -1,7 +1,7 @@
 | Bereich  | Julian | Tobias | Aileen | Oliver | Methusshan | Robert |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Frontend  | X | | X | | | |
+| Frontend  | X | | X | X | | |
 | Backend  | X | | | | | |
 | CouchDb | X | | | | | |
 | PouchDb | X | | | | | |
-| Three.js | | X | | | | |
+| Three.js | | X | | X | | |
