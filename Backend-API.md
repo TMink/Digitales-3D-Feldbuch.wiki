@@ -1,3 +1,48 @@
+## Projects
+
+**GET** all projects
+
+`http://localhost:3000/projects`
+
+___
+
+**GET** project by **ID**
+
+`http://localhost:3000/projects/*id*`
+
+___
+
+**DELETE** project by **ID**
+
+`http://localhost:3000/projects/*id*`
+
+___
+
+**POST** new project
+
+`http://localhost:3000/projects`
+
+
+```
+x-www-form-urlencoded
+
+{ name:         Xanten
+  description:  Dies ist eine Beschreibung der Ausgrabung in Xanten. }
+```
+___
+**PUT** project with **ID**
+
+`http://localhost:3000/projects/*id*`
+
+```
+x-www-form-urlencoded
+
+{ _rev:         1-57ee853ed60576aa53a3d0256f8a2199
+  name:         Xanten
+  description:  Dies ist eine Beschreibung der Ausgrabung in Xanten. }
+```
+
+
 ## Excavations
 
 **GET** all excavations
