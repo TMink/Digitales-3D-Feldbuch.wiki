@@ -96,3 +96,54 @@ x-www-form-urlencoded
   length:       20 Tage
   focus:        Interessante Funde }
 ```
+
+
+## Cuts
+
+**GET** all cuts
+
+`http://localhost:3000/cuts`
+
+___
+
+**GET** cut by **ID**
+
+`http://localhost:3000/cuts/*id*`
+
+___
+
+**DELETE** cut by **ID**
+
+`http://localhost:3000/cuts/*id*`
+
+___
+
+**POST** new cut 
+
+`http://localhost:3000/cuts`
+
+
+```
+x-www-form-urlencoded
+
+{ excavation_id: da3ff21160653893cf76f99a1f01e1a0
+  name:          Beispielschnit
+  description:   Bester Beispielschnitt
+  startlevel:    22
+  endlevel:      20 }
+```
+___
+**PUT** cut with **ID**
+
+`http://localhost:3000/cuts/*id*`
+
+```
+x-www-form-urlencoded
+
+{ _rev:          1-57ee853ed60576aa53a3d0256f8a2199
+  excavation_id: da3ff21160653893cf76f99a1f01e1a0
+  name:          Beispielschnit
+  description:   Bester Beispielschnitt
+  startlevel:    22
+  endlevel:      20 }
+```
