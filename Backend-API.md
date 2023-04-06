@@ -1,0 +1,53 @@
+## Excavations
+
+**GET** all excavations
+
+`http://localhost:3000/excavations`
+
+___
+
+**GET** excavation by **ID**
+
+`http://localhost:3000/excavations/*id*`
+
+___
+
+**DELETE** excavation by **ID**
+
+`http://localhost:3000/excavations/*id*`
+
+___
+
+**POST** new excavation
+
+`http://localhost:3000/excavations`
+
+
+```
+x-www-form-urlencoded
+
+{ name:         Xanten
+  description:  Dies ist eine Beschreibung der Ausgrabung in Xanten.
+  organization: Archeologischen Institut Koeln
+  client:       Technologische Hochschule Koeln
+  location:     Xante, Duetschland
+  length:       20 Tage
+  focus:        Interessante Funde }
+```
+___
+**PUT** excavation with **ID**
+
+`http://localhost:3000/excavations/*id*`
+
+```
+x-www-form-urlencoded
+
+{ _rev:         1-57ee853ed60576aa53a3d0256f8a2199
+  name:         Xanten
+  description:  Dies ist eine Beschreibung der Ausgrabung in Xanten.
+  organization: Archeologischen Institut Koeln
+  client:       Technologische Hochschule Koeln
+  location:     Xanten, Duetschland
+  length:       20 Tage
+  focus:        Interessante Funde }
+```
